@@ -18,6 +18,14 @@ export const faq: FaqItem[] = [
     a: "Naš specijalitet je praseće pečenje bez kosti. Sveže i vruće je svakog dana oko 15h.",
   },
   {
+    q: "Šta još ima na jelovniku?",
+    a: "Kuvamo domaću, tradicionalnu srpsku hranu. Sa roštilja: ćevapi, pljeskavice, rolovana vešalica i mešano meso. Gotova jela: sarme, mućkalica, juneći gulaš, prebranac, punjene paprike i čorbast pasulj. Tu su i teletina ispod sača, jagnjeće pečenje, Karađorđeva šnicla, teleća čorba, domaća pita, kajmak, pršuta, kulen i čvarci, riba, domaće salate i domaći dezerti.",
+  },
+  {
+    q: "Da li služite doručak?",
+    a: "Da. Za doručak imamo uštipke, domaću pitu, kačamak, omlet i jaja sa kobasicom.",
+  },
+  {
     q: "Da li imate živu muziku?",
     a: "Da. Živa muzika je svakog petka od 20h — tamburaši i starogradske pesme.",
   },

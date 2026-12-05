@@ -37,6 +37,10 @@ const faqEn = [
     a: "Boneless roast pork (praseće pečenje bez kosti), served fresh and hot every day at around 15:00.",
   },
   {
+    q: "What else is on the menu?",
+    a: "Traditional Serbian home cooking: grilled ćevapi and pljeskavica, sarma, mućkalica, beef goulash, stuffed peppers, veal baked under the bell, roast lamb, Karađorđeva schnitzel, cold platters with kajmak, prosciutto and kulen, fish, salads and homemade desserts. Breakfast is served too.",
+  },
+  {
     q: "Is there live music?",
     a: "Yes. Every Friday from 20:00, with tamburica players and old-town Serbian songs.",
   },
@@ -103,6 +107,37 @@ export default function EnglishPage() {
         loading="lazy"
         className="mt-6 w-full max-w-md rounded-sm border border-gold/30"
       />
+
+      <h2 className="mt-10 font-display text-2xl text-wine">
+        Traditional Serbian food
+      </h2>
+      <p className="mt-3 text-ink-soft leading-relaxed">
+        The roast is our signature, but the whole menu is traditional home
+        cooking:
+      </p>
+      <ul className="mt-3 list-disc space-y-1 pl-5 text-ink-soft leading-relaxed">
+        <li>
+          <strong>From the grill:</strong> ćevapi, pljeskavica (Serbian
+          burger), rolled pork loin (vešalica) and mixed grill platters.
+        </li>
+        <li>
+          <strong>Slow-cooked dishes:</strong> sarma (stuffed cabbage rolls),
+          mućkalica (pork and pepper stew), beef goulash, stuffed peppers,
+          baked beans (prebranac) and bean stew.
+        </li>
+        <li>
+          <strong>Roasts and classics:</strong> veal baked under the bell
+          (ispod sača), roast lamb and Karađorđeva schnitzel.
+        </li>
+        <li>
+          <strong>Starters:</strong> kajmak, prosciutto, kulen sausage,
+          čvarci, aged cheese, veal soup and homemade pie.
+        </li>
+        <li>
+          <strong>Also:</strong> fish, fresh Serbian salads, homemade
+          desserts, and breakfast with uštipci (fried dough) and kačamak.
+        </li>
+      </ul>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
         Live music every Friday
