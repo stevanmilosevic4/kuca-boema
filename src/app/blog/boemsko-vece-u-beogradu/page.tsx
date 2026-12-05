@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "gde na boemsko veče u Beogradu"
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/boemsko-vece-u-beogradu/" },
   title: "Gde na boemsko veče u Beogradu?",
   description:
     "Gde na boemsko veče u Beogradu? U Kući Boema u Rakovici: domaća rakija, praseće bajaderice i tamburaši petkom od 20h. Rezervišite sto na vreme.",

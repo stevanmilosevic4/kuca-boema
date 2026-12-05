@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "kafana rezervacije"
 export const metadata: Metadata = {
+  alternates: { canonical: "/rezervacije/" },
   title: "Kafana rezervacije — sto u Rakovici",
   description:
     "Kafana rezervacije u Beogradu — rezervišite sto u kafani Kuća Boema u Rakovici. Pozovite 060 500 9551. Utorak–subota 09–23h, nedelja 10–20h.",

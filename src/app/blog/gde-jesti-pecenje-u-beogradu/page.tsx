@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "gde jesti pečenje u Beogradu"
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/gde-jesti-pecenje-u-beogradu/" },
   title: "Gde jesti pečenje u Beogradu — vodič iz kafane",
   description:
     "Gde jesti pečenje u Beogradu? U Kući Boema u Rakovici bajaderice bez kosti izlaze vruće svakog dana u 15h. Jagnjetina, teletina ispod sača, za poneti.",

@@ -6,14 +6,43 @@ import { menu } from "@/data/menu";
 
 // Primarna ključna reč: "restoran domaće kuhinje Beograd"
 export const metadata: Metadata = {
+  alternates: { canonical: "/jelovnik/" },
   title: "Jelovnik — restoran domaće kuhinje",
   description:
     "Jelovnik kafane Kuća Boema u Rakovici — restoran domaće kuhinje u Beogradu: praseće pečenje bez kosti, roštilj, gotova jela, salate i domaći dezerti.",
 };
 
+// Menu JSON-LD — jela i cene čitljivi za Google i AI asistente.
+// Generiše se iz istog izvora kao vidljiv jelovnik (src/data/menu.ts).
+const menuSchema = {
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  name: "Jelovnik — Kuća Boema",
+  url: "https://kucaboema.rs/jelovnik/",
+  inLanguage: "sr",
+  hasMenuSection: menu.map((c) => ({
+    "@type": "MenuSection",
+    name: c.title.replace("★", "").trim(),
+    hasMenuItem: c.items.map((i) => ({
+      "@type": "MenuItem",
+      name: i.name,
+      ...(i.description ? { description: i.description } : {}),
+      offers: {
+        "@type": "Offer",
+        price: i.price.replace(/\./g, ""),
+        priceCurrency: "RSD",
+      },
+    })),
+  })),
+};
+
 export default function JelovnikPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(menuSchema) }}
+      />
       <Navbar />
       <main className="flex-1 bg-wine-dark py-16 text-cream">
         <div className="mx-auto max-w-5xl px-6">

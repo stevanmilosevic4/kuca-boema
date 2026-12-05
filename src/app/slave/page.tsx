@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "restoran za slavu Beograd"
 export const metadata: Metadata = {
+  alternates: { canonical: "/slave/" },
   title: "Restoran za slavu Beograd",
   description:
     "Restoran za slavu u Beogradu — Kuća Boema u Rakovici. Sarma, pečenje i posna trpeza po dogovoru, za celu porodicu. Rezervacije: 060 500 9551.",

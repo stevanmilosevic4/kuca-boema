@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "najbolja boemska kafana u Beogradu"
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/najbolja-boemska-kafana-u-beogradu/" },
   title: "Najbolja boemska kafana u Beogradu",
   description:
     "Šta čini najbolju boemsku kafanu u Beogradu? Domaća kuhinja, tambura i domaćinski red — otkrijte zašto gosti daju Kući Boema ocenu 4,9.",

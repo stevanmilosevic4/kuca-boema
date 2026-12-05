@@ -6,6 +6,7 @@ const footerLinks = [
   { href: "/proslave/", label: "Proslave" },
   { href: "/slave/", label: "Slave i krštenja" },
   { href: "/blog/", label: "Boemske priče" },
+  { href: "/en/", label: "English" },
 ];
 
 export default function Footer() {
@@ -15,7 +16,7 @@ export default function Footer() {
         <div>
           <p className="font-display text-lg text-gold-soft">Kuća Boema</p>
           <p className="text-sm">Hasanaginice 8a · Rakovica · Beograd</p>
-          <nav className="mt-2 flex justify-center gap-4 sm:justify-start">
+          <nav className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-2 sm:justify-start">
             {footerLinks.map((l) => (
               <Link
                 key={l.href}

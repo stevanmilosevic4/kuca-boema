@@ -3,6 +3,7 @@ import Link from "next/link";
 import PageShell from "@/components/PageShell";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/" },
   title: "Boemske priče — blog kafane",
   description:
     "Priče iz kafane Kuća Boema u Rakovici — o boemskim večerima, tamburašima, starogradskoj muzici i najboljim zalogajima Beograda.",

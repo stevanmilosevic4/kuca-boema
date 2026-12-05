@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "restoran roštilj i pečenje"
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/rostilj-i-pecenje-beograd/" },
   title: "Restoran za roštilj i pečenje u Beogradu",
   description:
     "Tražite restoran za roštilj i pečenje u Beogradu? U Kući Boema u Rakovici pečenje se vrti na ražnju, a roštilj cvrči na žaru — svaki dan osim ponedeljka.",

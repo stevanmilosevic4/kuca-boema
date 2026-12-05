@@ -4,11 +4,18 @@ export default function Hero() {
       id="vrh"
       className="relative flex min-h-[calc(100vh-3.75rem)] items-center justify-center overflow-hidden text-cream"
     >
+      {/* Glavna slika se učitava odmah (preload) — brži prvi ekran na telefonu. */}
+      <link
+        rel="preload"
+        as="image"
+        href="/hero/basta-kuca-boema.webp"
+        fetchPriority="high"
+      />
       {/* Fotografija bašte sa tamnim slojevima za čitljiv tekst. */}
       <div
         className="absolute inset-0 -z-20 bg-cover bg-center"
         style={{
-          backgroundImage: "url('/hero/basta-kuca-boema.jpg')",
+          backgroundImage: "url('/hero/basta-kuca-boema.webp')",
         }}
       />
       <div className="absolute inset-0 -z-10 bg-black/50" />

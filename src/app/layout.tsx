@@ -63,6 +63,21 @@ const restaurantSchema = {
   servesCuisine: "Serbian",
   image: "https://kucaboema.rs/logo/og.jpg",
   telephone: "+381605009551",
+  // Drugi broj (fiksni) — isti kao na strani Kontakt.
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      telephone: "+381605009551",
+      contactType: "reservations",
+      availableLanguage: ["sr", "en"],
+    },
+    {
+      "@type": "ContactPoint",
+      telephone: "+381113592765",
+      contactType: "reservations",
+      availableLanguage: ["sr"],
+    },
+  ],
   address: {
     "@type": "PostalAddress",
     streetAddress: "Hasanaginice 8a",
@@ -113,7 +128,11 @@ const restaurantSchema = {
   priceRange: "$$",
   url: "https://kucaboema.rs/",
   hasMenu: "https://kucaboema.rs/jelovnik/",
-  sameAs: ["https://www.instagram.com/kucaboema/"],
+  // Svi zvanični profili — dodati TripAdvisor i Facebook kad budu otvoreni.
+  sameAs: [
+    "https://www.instagram.com/kucaboema/",
+    "https://maps.app.goo.gl/LbJMdimcwjd8ATsN8",
+  ],
 };
 
 // Cloudflare Web Analytics — statistika poseta (bez kolačića, bez banera).

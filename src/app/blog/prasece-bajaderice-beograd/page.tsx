@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "praseće bajaderice"
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/prasece-bajaderice-beograd/" },
   title: "Praseće bajaderice — pečenje bez kosti",
   description:
     "Praseće bajaderice u Kući Boema: prase se prvo otkosti, pa peče. Vruće svakog dana u 15h u Rakovici. Za poneti na kilo uz poziv unapred.",

@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "kafana za slavu Rakovica"
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/kafana-za-slavu-rakovica/" },
   title: "Kafana za slavu Rakovica: slavite bez brige",
   description:
     "Kafana za slavu Rakovica — Kuća Boema sprema slavsku trpezu po dogovoru: sarma, pečenje, posna opcija. Deo sale za vaše društvo. Zakažite na vreme.",

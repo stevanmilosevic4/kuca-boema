@@ -1,0 +1,44 @@
+// Česta pitanja — jedan izvor za vidljivu sekciju na početnoj strani
+// i za FAQPage JSON-LD (Google + AI asistenti čitaju isti tekst).
+// Menjati samo uz proverene podatke (radno vreme, telefoni, muzika).
+
+export type FaqItem = { q: string; a: string };
+
+export const faq: FaqItem[] = [
+  {
+    q: "Gde se nalazi Kuća Boema?",
+    a: "Kuća Boema se nalazi u ulici Hasanaginice 8a, u Rakovici, u Beogradu.",
+  },
+  {
+    q: "Koje je radno vreme?",
+    a: "Radimo od utorka do subote od 09:00 do 23:00, a nedeljom od 10:00 do 20:00. Ponedeljkom ne radimo.",
+  },
+  {
+    q: "Šta je specijalitet kuće?",
+    a: "Naš specijalitet je praseće pečenje bez kosti. Sveže i vruće je svakog dana oko 15h.",
+  },
+  {
+    q: "Da li imate živu muziku?",
+    a: "Da. Živa muzika je svakog petka od 20h — tamburaši i starogradske pesme.",
+  },
+  {
+    q: "Kako da rezervišem sto?",
+    a: "Pozovite nas na 060 500 9551 ili 011 359 2765. Možete nam pisati i na Instagramu, @kucaboema.",
+  },
+  {
+    q: "Da li mogu da naručim hranu za poneti?",
+    a: "Da. Sva jela, pa i pečenje za slavu, možete naručiti za poneti. Pozovite unapred na 060 500 9551.",
+  },
+  {
+    q: "Da li organizujete slave, rođendane i krštenja?",
+    a: "Da. Organizujemo slave, rođendane, krštenja i porodične ručkove, i za veća društva. Meni slažemo po dogovoru, a po potrebi spremamo i posnu trpezu.",
+  },
+  {
+    q: "Da li ima parkinga?",
+    a: "Da. Javnog parkinga oko kafane ima sasvim dovoljno.",
+  },
+  {
+    q: "Da li imate baštu?",
+    a: "Da. Kad je lepo vreme, možete sedeti u našoj bašti.",
+  },
+];

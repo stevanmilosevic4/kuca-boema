@@ -4,6 +4,7 @@ import PageShell from "@/components/PageShell";
 
 // Primarna ključna reč: "kafana sa tamburašima"
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/kafana-sa-tamburasima/" },
   title: "Kafana sa tamburašima u Beogradu",
   description:
     "Kafana sa tamburašima u Beogradu — Kuća Boema u Rakovici. Živa muzika petkom od 20h, starogradske pesme, pečenje i domaća rakija. Rezervišite sto.",
