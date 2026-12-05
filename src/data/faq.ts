@@ -27,7 +27,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: "Da li imate živu muziku?",
-    a: "Da. Živa muzika je svakog petka od 20h — tamburaši i starogradske pesme.",
+    a: "Da. Svakog petka od 20h je živa muzika — klavijature i dva pevača. Četvrtkom sviraju tamburaši.",
   },
   {
     q: "Kako da rezervišem sto?",

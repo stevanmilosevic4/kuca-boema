@@ -42,7 +42,7 @@ const faqEn = [
   },
   {
     q: "Is there live music?",
-    a: "Yes. Every Friday from 20:00, with tamburica players and old-town Serbian songs.",
+    a: "Yes. Every Friday from 20:00 there is live music with a keyboard player and two singers. On Thursdays, tamburica players perform.",
   },
   {
     q: "How do I book a table?",
@@ -140,11 +140,12 @@ export default function EnglishPage() {
       </ul>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
-        Live music every Friday
+        Live music on Thursdays and Fridays
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Every Friday from 20:00 we have live music: tamburica players and
-        old-town Serbian songs. Please book a table in advance.
+        Every Friday from 20:00 we have live music with a keyboard player and
+        two singers. On Thursdays, tamburica players perform. Please book a
+        table in advance.
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
