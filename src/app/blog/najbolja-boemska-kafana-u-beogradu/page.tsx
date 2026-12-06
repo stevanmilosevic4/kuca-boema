@@ -54,7 +54,8 @@ export default function Post() {
         ikakve borbe. Stalni gosti već znaju: ko dođe u tri, jede najbolje.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Petkom od 20h stižu i tamburaši sa starogradskim pesmama, pa se od
+        Četvrtkom stižu tamburaši sa starogradskim pesmama, a petkom od 20h je
+        živa muzika, pa se od
         kasnog ručka lako stigne do večeri koja se pamti.
       </p>
 

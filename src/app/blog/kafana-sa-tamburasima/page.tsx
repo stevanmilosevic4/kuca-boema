@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/kafana-sa-tamburasima/" },
   title: "Kafana sa tamburašima u Beogradu",
   description:
-    "Kafana sa tamburašima u Beogradu — Kuća Boema u Rakovici. Živa muzika petkom od 20h, starogradske pesme, pečenje i domaća rakija. Rezervišite sto.",
+    "Kafana sa tamburašima u Beogradu — Kuća Boema u Rakovici. Tamburaši četvrtkom, starogradske pesme, pečenje i domaća rakija. Rezervišite sto.",
 };
 
 export default function Post() {
@@ -25,7 +25,7 @@ export default function Post() {
         Kafana sa tamburašima danas se traži kao nekad dobar majstor — svi
         znaju da negde postoji, ali malo ko zna gde da je nađe. Mi u Kući
         Boema, u Hasanaginice 8a u Rakovici, imamo jednostavan odgovor: dođite
-        petkom. Od 20 časova kod nas sviraju tamburaši, starogradska pesma
+        četvrtkom. Tog dana kod nas sviraju tamburaši, starogradska pesma
         kreće od stola do stola, i negde oko treće pesme cela kafana peva.
       </p>
       <p className="mb-4 text-ink-soft leading-relaxed">
@@ -38,7 +38,7 @@ export default function Post() {
         Kako izgleda veče u kafani sa tamburašima
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Petkom oko osam uveče kafana promeni ritam. Tamburaši uđu tiho, gotovo
+        Četvrtkom uveče kafana promeni ritam. Tamburaši uđu tiho, gotovo
         neprimetno, i krenu od stola do stola. Prvo neka lagana starogradska,
         tek da se probije led. Onda neko iz ugla naruči svoju pesmu — i gotovo,
         tihih stolova više nema.
@@ -56,8 +56,8 @@ export default function Post() {
       <p className="mt-3 text-ink-soft leading-relaxed">
         Uz tamburu ide ozbiljna trpeza. Za početak meze: kajmak, pršuta,
         čvarci. Onda naše praseće bajaderice — pečenje bez kosti koje se seče
-        bez muke, vruće svakog dana od 15 časova, pa ga petkom uveče slobodno
-        tražite. Ko je za roštilj, tu su ćevapi na kajmaku, boemski ražnjić i
+        bez muke, vruće svakog dana od 15 časova, pa ga četvrtkom uveče
+        slobodno tražite. Ko je za roštilj, tu su ćevapi na kajmaku, boemski ražnjić i
         gurmanska pljeskavica.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
@@ -68,24 +68,25 @@ export default function Post() {
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
-        Savet domaćina: petkom rezervišite sto
+        Savet domaćina: četvrtkom rezervišite sto
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Petkom je kafana puna, a leti i bašta. Zato da kažemo otvoreno: bez
+        Četvrtkom je kafana puna, a leti i bašta. Zato da kažemo otvoreno: bez
         rezervacije rizikujete da veče uz tamburaše slušate s ulice. Pozovite
         nas na 060 500 9551 ili na fiksni 011/359-2765, recite koliko vas
         dolazi i sto vas čeka.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Parkinga oko kafane ima dovoljno, pa ni to nije briga. Petkom radimo od
-        9 ujutru do 23 časa, ali za muziku važi jedno pravilo — dođite pre
-        osam, smestite se, poručite meze i sačekajte prvu pesmu na miru. Ostalo
-        prepustite tamburašima.
+        Parkinga oko kafane ima dovoljno, pa ni to nije briga. Četvrtkom radimo
+        od 9 ujutru do 23 časa, ali za muziku važi jedno pravilo — dođite
+        ranije, smestite se, poručite meze i sačekajte prvu pesmu na miru.
+        Ostalo prepustite tamburašima. A ko više voli klavijature i pevače,
+        živa muzika je i petkom od 20h.
       </p>
 
       <p className="mt-8 text-ink-soft leading-relaxed">
-        Ako ste dugo tražili pravu kafanu sa tamburašima, petak uveče u Kući
-        Boema je vaš odgovor.
+        Ako ste dugo tražili pravu kafanu sa tamburašima, četvrtak uveče u
+        Kući Boema je vaš odgovor.
       </p>
       <p className="mt-6 text-ink-soft">
         Pogledajte{" "}

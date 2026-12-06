@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/kafana-sa-starogradskom-muzikom/" },
   title: "Kafana sa starogradskom muzikom",
   description:
-    "Kafana sa starogradskom muzikom u Beogradu — pesme koje ne stare, petkom od 20h u Kući Boema u Rakovici. Uz pečenje, rakiju i domaćinski red.",
+    "Kafana sa starogradskom muzikom u Beogradu — pesme koje ne stare, četvrtkom uz tamburaše u Kući Boema u Rakovici. Uz pečenje, rakiju i domaćinski red.",
 };
 
 export default function Post() {
@@ -25,8 +25,8 @@ export default function Post() {
         Starogradska pesma je srce svake prave kafane. To su melodije koje su
         pevali naši stari — i koje i danas, čim krenu, podignu ceo sto. Ako
         tražite kafanu sa starogradskom muzikom u Beogradu, u Kući Boema u
-        Rakovici čeka vas baš takvo veče: petkom od 20h, uživo, od stola do
-        stola.
+        Rakovici čeka vas baš takvo veče: četvrtkom, uživo, uz tamburaše, od
+        stola do stola.
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
@@ -59,9 +59,9 @@ export default function Post() {
         Kad doći i kako sačuvati sto
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Muzika svira petkom od 20h, a najlepše mesto ima onaj ko dođe ranije —
+        Tamburaši sviraju četvrtkom, a najlepše mesto ima onaj ko dođe ranije —
         da na miru poruči meze i dočeka prvu pesmu za postavljenim stolom.
-        Petak se popuni brzo, pa pozovite 060 500 9551 ili 011/359-2765 i
+        Četvrtak se popuni brzo, pa pozovite 060 500 9551 ili 011/359-2765 i
         recite koliko vas stiže. Parkinga oko kafane ima dovoljno, a leti se
         pesma najlepše čuje iz bašte.
       </p>

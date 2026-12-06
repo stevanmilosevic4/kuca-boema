@@ -78,9 +78,9 @@ export default function Post() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Zato što se do nas lako stiže, a parkinga oko kafane ima dovoljno — bez
-        kruženja i nervoze. Kad je lepo vreme, sedi se u bašti. Petkom od 20h
-        sviraju tamburaši i starogradska muzika, pa se ručak ume pretvoriti u
-        veče. Radimo od utorka do subote od 9 do 23h, nedeljom od 10 do 20h, a
+        kruženja i nervoze. Kad je lepo vreme, sedi se u bašti. Četvrtkom
+        sviraju tamburaši, a petkom od 20h je živa muzika, pa se ručak ume
+        pretvoriti u veče. Radimo od utorka do subote od 9 do 23h, nedeljom od 10 do 20h, a
         ponedeljkom se odmaramo. Gosti su nam na Google-u dali ocenu 4,9. Ne
         hvalimo se, samo kažemo.
       </p>
