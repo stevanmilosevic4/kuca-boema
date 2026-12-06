@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const links = [
   { href: "/#specijalitet", label: "Specijalitet" },
@@ -14,6 +15,22 @@ const links = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+
+  // Dugme za jezik: na srpskim stranama vodi na engleski, i obrnuto.
+  // Jelovnik ima svoju englesku verziju, ostale strane idu na /en/.
+  const pathname = usePathname() || "/";
+  const isEn = pathname.startsWith("/en");
+  const lang = isEn
+    ? {
+        label: "SR",
+        title: "Srpski",
+        href: pathname.startsWith("/en/menu") ? "/jelovnik/" : "/",
+      }
+    : {
+        label: "EN",
+        title: "English",
+        href: pathname.startsWith("/jelovnik") ? "/en/menu/" : "/en/",
+      };
 
   return (
     <header className="sticky top-0 z-50 border-b border-gold/30 bg-wine-dark/95 text-cream backdrop-blur">
@@ -58,7 +75,16 @@ export default function Navbar() {
           </li>
         </ul>
 
-        {/* Mobile toggle */}
+        {/* Jezik + mobilni meni */}
+        <div className="flex items-center gap-4 md:ml-6">
+          <Link
+            href={lang.href}
+            title={lang.title}
+            aria-label={lang.title}
+            className="rounded-full border border-gold/70 px-3 py-1 text-xs font-medium tracking-widest text-gold-soft transition-colors hover:bg-gold hover:text-wine-dark"
+          >
+            {lang.label}
+          </Link>
         <button
           type="button"
           aria-label="Meni"
@@ -72,6 +98,7 @@ export default function Navbar() {
             <span className="block h-0.5 w-6 bg-cream" />
           </div>
         </button>
+        </div>
       </nav>
 
       {/* Mobile menu */}

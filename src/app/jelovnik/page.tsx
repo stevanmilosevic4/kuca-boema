@@ -6,7 +6,10 @@ import { menu } from "@/data/menu";
 
 // Primarna ključna reč: "restoran domaće kuhinje Beograd"
 export const metadata: Metadata = {
-  alternates: { canonical: "/jelovnik/" },
+  alternates: {
+    canonical: "/jelovnik/",
+    languages: { sr: "/jelovnik/", en: "/en/menu/" },
+  },
   title: "Jelovnik — restoran domaće kuhinje",
   description:
     "Jelovnik kafane Kuća Boema u Rakovici — restoran domaće kuhinje u Beogradu: praseće pečenje bez kosti, roštilj, gotova jela, salate i domaći dezerti.",

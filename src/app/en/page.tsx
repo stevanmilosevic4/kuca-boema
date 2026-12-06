@@ -198,12 +198,12 @@ export default function EnglishPage() {
       <p className="mt-3 text-ink-soft leading-relaxed">
         The{" "}
         <Link
-          href="/jelovnik/"
+          href="/en/menu/"
           className="text-wine underline decoration-gold underline-offset-4"
         >
           full menu with prices
         </Link>{" "}
-        is in Serbian. Prices are in Serbian dinars (RSD).
+        is available in English. Prices are in Serbian dinars (RSD).
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
