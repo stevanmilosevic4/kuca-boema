@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#3d1016" />
+    <link rel="icon" type="image/png" href="/icons/favicon-64.png" />
+    <title>Rezervacija stola – Kuća Boema</title>
+    <meta name="description" content="Pošaljite zahtev za rezervaciju stola u kafani Kuća Boema, Rakovica, Beograd." />
+  </head>
+  <body>
+    <div id="app">
+      <header class="bg-wine-dark text-cream">
+        <div class="mx-auto flex max-w-xl items-center gap-3 px-4 py-4">
+          <img src="/icons/kucica.png" alt="" width="40" height="40" class="rounded-sm" />
+          <div class="flex-1">
+            <p class="font-display text-2xl leading-tight">Kuća Boema</p>
+            <p class="text-xs uppercase tracking-[0.3em] text-gold-soft">est. 2024 · Rakovica</p>
+          </div>
+        </div>
+      </header>
+      <main class="mx-auto max-w-xl px-4 py-8">
+        <h1 class="font-display text-4xl text-wine">Rezervacija stola</h1>
+        <div class="rule-gold my-5 max-w-xs"></div>
+        <a id="call" href="tel:+381605009551" class="flex items-center justify-between gap-4 rounded-md border border-gold/40 bg-cream p-5">
+          <span>
+            <span id="call-hint" class="block text-ink-soft">Za posebne želje ili detalje, pozovite nas.</span>
+            <span id="call-phone" class="mt-1 block text-2xl font-semibold text-wine">060 500 9551</span>
+          </span>
+          <span class="rounded-full bg-wine px-5 py-3 font-semibold text-cream">Pozovi</span>
+        </a>
+        <p class="mt-8 rounded-md border border-dashed border-gold/50 p-4 text-ink-soft">
+          Forma za slanje zahteva se gradi u koraku 3.
+        </p>
+      </main>
+    </div>
+    <script type="module" src="/src/guest/main.ts"></script>
+  </body>
+</html>

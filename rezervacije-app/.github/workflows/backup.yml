@@ -1,0 +1,47 @@
+name: Rezervna kopija baze
+
+# Svake noći u 03:17 (UTC) izvozi celu bazu u SQL fajl.
+# Fajl se čuva kao privatni artefakt ovog repoa 90 dana.
+# Uz to D1 ima i svoj "Time Travel" (vraćanje na bilo koji trenutak u poslednjih 7 dana).
+#
+# Radi tek kad se u GitHub repo dodaju tajne CLOUDFLARE_API_TOKEN i CLOUDFLARE_ACCOUNT_ID.
+# Do tada se preskače, a bazu čuva Time Travel.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Da li postoji token
+        id: token
+        run: echo "ok=${{ secrets.CLOUDFLARE_API_TOKEN != '' }}" >> "$GITHUB_OUTPUT"
+      - if: steps.token.outputs.ok != 'true'
+        run: echo "Nema CLOUDFLARE_API_TOKEN u tajnama repoa. Kopija se preskače."
+      - if: steps.token.outputs.ok == 'true'
+        uses: actions/checkout@v4
+      - if: steps.token.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - if: steps.token.outputs.ok == 'true'
+        run: npm ci
+      - if: steps.token.outputs.ok == 'true'
+        name: Izvoz baze
+        run: |
+          DATE=$(TZ=Europe/Belgrade date +%F)
+          npx wrangler d1 export kuca-boema-rezervacije --remote --output "kb-$DATE.sql"
+          gzip "kb-$DATE.sql"
+          echo "FILE=kb-$DATE.sql.gz" >> "$GITHUB_ENV"
+      - if: steps.token.outputs.ok == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.FILE }}
+          path: ${{ env.FILE }}
+          retention-days: 90
