@@ -124,7 +124,7 @@ export default function Post() {
         , i mi, neskromno, mislimo da su obe fenomenalne.
       </p>
       <p className={p}>
-        Ako taj dan postite na vodi, pitajte nas za ulje pre nego što poručite.
+        U pitu ide ulje, pa je birajte za dane kada je ulje dozvoljeno.
       </p>
       <p className={p}>
         Svratite u Kuću Boema i ostanite malo duže. Svima koji poste, želimo
