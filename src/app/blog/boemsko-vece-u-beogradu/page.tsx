@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/boemsko-vece-u-beogradu/" },
   title: "Gde na boemsko veče u Beogradu?",
   description:
-    "Gde na boemsko veče u Beogradu? U Kući Boema u Rakovici: domaća rakija, praseće bajaderice i tamburaši petkom od 20h. Rezervišite sto na vreme.",
+    "Gde na boemsko veče u Beogradu? U Kući Boema u Rakovici: domaća rakija, praseće bajaderice, tamburaši četvrtkom od 19h i živa muzika petkom od 20h.",
 };
 
 export default function Post() {
@@ -24,7 +24,7 @@ export default function Post() {
       <p className="mb-4 text-ink-soft leading-relaxed">
         Ako se pitate gde na boemsko veče u Beogradu, a ne mili vam se gužva u
         centru, imamo predlog. Kuća Boema u Rakovici, u Hasanaginice 8a,
-        otvorena je 2024. i već nosi ocenu 4,9 na Google-u. Petkom od 20h sviraju tamburaši, rakija je domaća, a pečenje
+        otvorena je 2024. i već nosi ocenu 4,9 na Google-u. Četvrtkom od 19h sviraju tamburaši, petkom od 20h je živa muzika, rakija je domaća, a pečenje
         se vadi iz peći svakog dana u 15h.
       </p>
       <p className="mb-4 text-ink-soft leading-relaxed">
@@ -61,10 +61,10 @@ export default function Post() {
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
-        Petkom tambura, pa „još malo pa idemo“
+        Četvrtkom tambura, petkom pevači, pa „još malo pa idemo“
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Petkom od 20h u kafanu ulaze tamburaši. Starogradska pesma se prvo
+        Četvrtkom od 19h u kafanu ulaze tamburaši, a petkom od 20h sviraju klavijature i pevaju pevač i pevačica. Pesma se prvo
         sluša, pa pevuši, pa se na kraju peva iz glasa. Negde između stigne još
         jedna tura rakije, poruči se dezert, i neko za stolom kaže ono naše:
         „još malo pa idemo“. Po pravilu, to malo potraje. Radimo do 23h, taman
@@ -80,14 +80,14 @@ export default function Post() {
         dovoljno. Za tople večeri tu je bašta.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Ako dolazite s društvom, rezervišite sto na vreme, petak se brzo
-        popuni. Zovite 060 500 9551 ili 011/359-2765. Ponedeljkom smo
+        Ako dolazite s društvom, rezervišite sto na vreme. Zovite 060 500 9551
+        ili 011/359-2765. Ponedeljkom smo
         zatvoreni, od utorka do subote radimo od 9 do 23h, nedeljom od 10 do
         20h.
       </p>
 
       <p className="mt-8 text-ink-soft leading-relaxed">
-        Vidimo se u petak — tamburaši kreću u 20h, rakija je hladna, a sto vas
+        Vidimo se — tamburaši kreću četvrtkom u 19h, živa muzika petkom u 20h, rakija je hladna, a sto vas
         čeka ako ga na vreme rezervišete.
       </p>
       <p className="mt-6 text-ink-soft">

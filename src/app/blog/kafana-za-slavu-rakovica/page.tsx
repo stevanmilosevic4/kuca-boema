@@ -69,8 +69,9 @@ export default function Post() {
         Za slavu vam odvojimo deo sale, samo za vaše goste. Društvo od deset
         ili od četrdeset — dogovorimo se. Slavski kolač i žito donesete svoje,
         mesto na stolu ih čeka. Leti radi i bašta, a parkinga oko kafane ima
-        dovoljno, pa niko ne kruži po kraju. Padne li vam slava u petak,
-        dobijate i tamburaše — živa muzika svira petkom od 20 časova. Isto važi
+        dovoljno, pa niko ne kruži po kraju. Padne li vam slava u četvrtak,
+        dobijate i tamburaše, od 19 časova. Petkom od 20 časova sviraju
+        klavijature, uz pevača i pevačicu. Isto važi
         za krštenja i rođendane: meni po dogovoru, vaš deo sale i domaćinski
         red.
       </p>

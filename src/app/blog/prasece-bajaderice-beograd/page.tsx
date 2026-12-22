@@ -61,8 +61,8 @@ export default function Post() {
       <p className="mt-3 text-ink-soft leading-relaxed">
         Najbolje su dok su tople: korica još puca, a meso se ne seče nego
         razdvaja. Uz to topla lepinja ili pogača, kašika kajmaka i sveža salata
-        — i ne treba vam više ništa, osim vremena da se sedi. Petkom uveče uz
-        sve to zasviraju i tamburaši, pa se od pečenja lako stigne do pesme.
+        — i ne treba vam više ništa, osim vremena da se sedi. Četvrtkom od 19h
+        uz sve to zasviraju i tamburaši, pa se od pečenja lako stigne do pesme.
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
