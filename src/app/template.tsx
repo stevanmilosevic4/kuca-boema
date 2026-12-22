@@ -1,6 +1,6 @@
 "use client";
 
-// Obaveštenje o kolačićima + Microsoft Clarity.
+// Obaveštenje o kolačićima + analitika (Microsoft Clarity).
 // Clarity se učitava TEK kada posetilac klikne "Prihvatam" (pristanak po ZZPL-u).
 // Izbor se pamti u localStorage i može da se promeni klikom na "Kolačići" u dnu strane.
 
@@ -60,20 +60,18 @@ function clearClarityCookies() {
 const TEXT = {
   sr: {
     title: "Kolačići",
-    body: "Koristimo Microsoft Clarity da vidimo kako se sajt koristi (klikovi, skrolovanje, snimak posete) i da ga popravimo. Za to su potrebni kolačići i vaš pristanak. Podatke za nas obrađuje Microsoft. Bez pristanka sajt radi isto.",
+    body: "Koristimo analitičke alate da pratimo kako se sajt koristi i kako da ga popravimo. Za to su potrebni kolačići i vaš pristanak.",
     question: "Da li se slažete?",
     accept: "Prihvatam",
     decline: "Ne prihvatam",
-    note: "Pristanak možete povući kad god želite, klikom na „Kolačići“ u dnu strane. Rukovalac: Nikola Milošević PR, ugostiteljska radnja Restoran Boemska kuća, office@kucaboema.rs.",
     reopen: "Kolačići",
   },
   en: {
     title: "Cookies",
-    body: "We use Microsoft Clarity to see how the site is used (clicks, scrolling, session replay) so we can improve it. This needs cookies and your consent. Microsoft processes the data for us. The site works the same without consent.",
+    body: "We use analytics tools to see how the site is used and how to improve it. This needs cookies and your consent.",
     question: "Do you agree?",
     accept: "Accept",
     decline: "Decline",
-    note: "You can withdraw consent at any time via “Cookies” at the bottom of the page. Controller: Nikola Milošević PR, Restoran Boemska kuća, office@kucaboema.rs.",
     reopen: "Cookies",
   },
 };
@@ -120,7 +118,6 @@ export default function Template({ children }: { children: ReactNode }) {
                 <strong className="font-semibold text-gold-soft">{t.title}.</strong>{" "}
                 {t.body} <strong className="font-semibold">{t.question}</strong>
               </p>
-              <p className="mt-1 text-xs opacity-75">{t.note}</p>
             </div>
             <div className="flex shrink-0 gap-3">
               <button
