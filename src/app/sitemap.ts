@@ -15,6 +15,7 @@ const routes: { path: string; priority: number }[] = [
   { path: "/en/", priority: 0.7 },
   { path: "/en/menu/", priority: 0.7 },
   { path: "/blog/", priority: 0.5 },
+  { path: "/blog/post-i-posna-pita/", priority: 0.6 },
   { path: "/blog/prasece-bajaderice-beograd/", priority: 0.6 },
   { path: "/blog/gde-jesti-pecenje-u-beogradu/", priority: 0.6 },
   { path: "/blog/kafana-za-slavu-rakovica/", priority: 0.6 },
