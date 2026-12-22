@@ -60,7 +60,7 @@ function clearClarityCookies() {
 const TEXT = {
   sr: {
     title: "Kolačići",
-    body: "Koristimo analitičke alate da pratimo kako se sajt koristi i kako da ga popravimo. Za to su potrebni kolačići i vaš pristanak.",
+    body: "Ovaj sajt koristi kolačiće za analitiku.",
     question: "Da li se slažete?",
     accept: "Prihvatam",
     decline: "Ne prihvatam",
@@ -68,7 +68,7 @@ const TEXT = {
   },
   en: {
     title: "Cookies",
-    body: "We use analytics tools to see how the site is used and how to improve it. This needs cookies and your consent.",
+    body: "This site uses cookies for analytics.",
     question: "Do you agree?",
     accept: "Accept",
     decline: "Decline",
@@ -115,7 +115,6 @@ export default function Template({ children }: { children: ReactNode }) {
           <div className="mx-auto flex max-w-5xl flex-col gap-3 px-5 py-4 md:flex-row md:items-center md:gap-6">
             <div className="flex-1 text-sm leading-relaxed">
               <p>
-                <strong className="font-semibold text-gold-soft">{t.title}.</strong>{" "}
                 {t.body} <strong className="font-semibold">{t.question}</strong>
               </p>
             </div>
