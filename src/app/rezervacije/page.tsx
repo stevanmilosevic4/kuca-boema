@@ -3,12 +3,11 @@ import Link from "next/link";
 import PageShell from "@/components/PageShell";
 import ReservationForm from "@/components/ReservationForm";
 
-// Primarna ključna reč: "kafana rezervacije"
 export const metadata: Metadata = {
   alternates: { canonical: "/rezervacije/" },
-  title: "Kafana rezervacije — sto u Rakovici",
+  title: "Rezervišite svoj sto",
   description:
-    "Kafana rezervacije u Beogradu — rezervišite sto u kafani Kuća Boema u Rakovici — online, za minut. Utorak–subota 09–23h, nedelja 10–20h.",
+    "Rezervišite sto u kafani Kuća Boema u Rakovici, Beograd — online, za minut. Utorak–subota 09–23h, nedelja 10–20h.",
 };
 
 export default function RezervacijePage() {
@@ -18,7 +17,7 @@ export default function RezervacijePage() {
         Kuća Boema · Rakovica
       </p>
       <h1 className="font-display text-4xl text-wine sm:text-5xl">
-        Kafana rezervacije — rezervišite svoj sto
+        Rezervišite svoj sto
       </h1>
       <div className="rule-gold my-6 max-w-xs" />
 
