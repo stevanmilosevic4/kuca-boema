@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Hero() {
   return (
     <section
@@ -42,12 +44,12 @@ export default function Hero() {
           >
             Pogledajte jelovnik
           </a>
-          <a
-            href="#kontakt"
+          <Link
+            href="/rezervacije/"
             className="rounded-full border border-gold-soft/60 px-7 py-3 font-medium text-cream transition-colors hover:bg-cream/10"
           >
             Rezervišite sto
-          </a>
+          </Link>
         </div>
       </div>
     </section>

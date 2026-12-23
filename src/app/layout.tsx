@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   // Description ≤155, sa primarnom ključnom reči i USP-om.
   description:
-    "Kafana Kuća Boema u Rakovici, Beograd — domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Rezervacije: 060 500 9551.",
+    "Kafana Kuća Boema u Rakovici, Beograd — domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Rezervišite sto online.",
   keywords: [
     "kafana Kuća Boema",
     "Kuća Boema Beograd",
@@ -68,13 +68,13 @@ const restaurantSchema = {
     {
       "@type": "ContactPoint",
       telephone: "+381605009551",
-      contactType: "reservations",
+      contactType: "customer service",
       availableLanguage: ["sr", "en"],
     },
     {
       "@type": "ContactPoint",
       telephone: "+381113592765",
-      contactType: "reservations",
+      contactType: "customer service",
       availableLanguage: ["sr"],
     },
   ],
@@ -107,7 +107,11 @@ const restaurantSchema = {
       closes: "20:00",
     },
   ],
-  acceptsReservations: true,
+  acceptsReservations: "https://kucaboema.rs/rezervacije/",
+  potentialAction: {
+    "@type": "ReserveAction",
+    target: "https://kucaboema.rs/rezervacije/",
+  },
   amenityFeature: [
     {
       "@type": "LocationFeatureSpecification",

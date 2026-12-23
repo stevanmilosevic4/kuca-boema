@@ -61,8 +61,14 @@ export default function Post() {
       <p className="mt-3 text-ink-soft leading-relaxed">
         Tamburaši sviraju četvrtkom od 19h, a petkom od 20h je živa muzika uz klavijature, pevača i pevačicu. Najlepše mesto ima onaj ko dođe ranije —
         da na miru poruči meze i dočeka prvu pesmu za postavljenim stolom.
-        Rezervišite na vreme: pozovite 060 500 9551 ili 011/359-2765 i
-        recite koliko vas stiže. Parkinga oko kafane ima dovoljno, a leti se
+        Rezervišite na vreme: popunite{" "}
+        <Link
+          href="/rezervacije/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          online formu
+        </Link>{" "}
+        i recite koliko vas stiže. Parkinga oko kafane ima dovoljno, a leti se
         pesma najlepše čuje iz bašte.
       </p>
 

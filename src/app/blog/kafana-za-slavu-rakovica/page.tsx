@@ -80,8 +80,15 @@ export default function Post() {
         Kako da zakažete slavu
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Pozovite 060 500 9551 ili fiksni 011/359-2765. Dogovorimo datum, broj
-        gostiju i meni — mrsni ili posni. Radimo od utorka do subote od 9 do
+        Pošaljite datum i broj gostiju kroz{" "}
+        <Link
+          href="/rezervacije/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          online formu
+        </Link>
+        . Za više od 15 osoba pozovite 060 500 9551, da dogovorimo meni —
+        mrsni ili posni. Radimo od utorka do subote od 9 do
         23, nedeljom od 10 do 20, a ponedeljkom smo zatvoreni, pa taj dan
         imajte u vidu kad birate datum.
       </p>

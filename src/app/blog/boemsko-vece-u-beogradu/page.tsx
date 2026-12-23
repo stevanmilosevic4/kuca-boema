@@ -80,8 +80,14 @@ export default function Post() {
         dovoljno. Za tople večeri tu je bašta.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Ako dolazite s društvom, rezervišite sto na vreme. Zovite 060 500 9551
-        ili 011/359-2765. Ponedeljkom smo
+        Ako dolazite s društvom, na vreme{" "}
+        <Link
+          href="/rezervacije/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          rezervišite sto online
+        </Link>
+        . Ponedeljkom smo
         zatvoreni, od utorka do subote radimo od 9 do 23h, nedeljom od 10 do
         20h.
       </p>

@@ -2,7 +2,11 @@
 // i za FAQPage JSON-LD (Google + AI asistenti čitaju isti tekst).
 // Menjati samo uz proverene podatke (radno vreme, telefoni, muzika).
 
-export type FaqItem = { q: string; a: string };
+export type FaqItem = {
+  q: string;
+  a: string;
+  link?: { href: string; label: string };
+};
 
 export const faq: FaqItem[] = [
   {
@@ -31,7 +35,8 @@ export const faq: FaqItem[] = [
   },
   {
     q: "Kako da rezervišem sto?",
-    a: "Pozovite nas na 060 500 9551 ili 011 359 2765. Možete nam pisati i na Instagramu, @kucaboema.",
+    a: "Rezervišite online, preko forme na kucaboema.rs/rezervacije. Potreban je samo minut.",
+    link: { href: "/rezervacije/", label: "Otvorite formu za rezervaciju" },
   },
   {
     q: "Da li mogu da naručim hranu za poneti?",

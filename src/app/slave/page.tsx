@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/slave/" },
   title: "Restoran za slavu Beograd",
   description:
-    "Restoran za slavu u Beogradu — Kuća Boema u Rakovici. Sarma, pečenje i posna trpeza po dogovoru, za celu porodicu. Rezervacije: 060 500 9551.",
+    "Restoran za slavu u Beogradu — Kuća Boema u Rakovici. Sarma, pečenje i posna trpeza po dogovoru, za celu porodicu. Rezervišite online.",
 };
 
 export default function SlavePage() {
@@ -48,13 +48,22 @@ export default function SlavePage() {
       </p>
 
       <div className="mt-10">
-        <a
-          href="tel:+381605009551"
+        <Link
+          href="/rezervacije/"
           className="inline-block rounded-full bg-gold px-8 py-3 font-medium text-wine-dark transition-transform hover:scale-105"
         >
-          Zakažite slavu: 060 500 9551
-        </a>
+          Rezervišite termin online
+        </Link>
       </div>
+      <p className="mt-4 text-sm text-ink-soft">
+        Za više od 15 osoba meni dogovaramo telefonom:{" "}
+        <a
+          href="tel:+381605009551"
+          className="text-wine underline decoration-gold underline-offset-4"
+        >
+          060 500 9551
+        </a>
+      </p>
 
       <p className="mt-8 text-ink-soft">
         Pogledajte i{" "}

@@ -83,7 +83,14 @@ export default function Post() {
 
       <p className="mt-8 text-ink-soft leading-relaxed">
         Bajaderice izlaze u tri — dođite u Hasanaginice 8a u Rakovici, a sto
-        najlakše sačuvate pozivom na 060 500 9551.
+        najlakše sačuvate preko{" "}
+        <Link
+          href="/rezervacije/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          online forme
+        </Link>
+        .
       </p>
       <p className="mt-6 text-ink-soft">
         Pogledajte{" "}

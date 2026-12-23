@@ -88,8 +88,14 @@ export default function Post() {
 
       <p className="mt-8 text-ink-soft leading-relaxed">
         Sledeći put kad se zapitate gde jesti pečenje u Beogradu, znajte da vas
-        u Hasanaginice 8a čeka odgovor koji se oseti već s vrata — sto
-        rezervišite na 060 500 9551 ili 011/359-2765.
+        u Hasanaginice 8a čeka odgovor koji se oseti već s vrata — sto{" "}
+        <Link
+          href="/rezervacije/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          rezervišite online
+        </Link>
+        .
       </p>
       <p className="mt-6 text-ink-soft">
         Pogledajte{" "}

@@ -72,9 +72,14 @@ export default function Post() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Da kažemo otvoreno: bez rezervacije rizikujete da veče uz tamburaše
-        slušate s ulice. Pozovite
-        nas na 060 500 9551 ili na fiksni 011/359-2765, recite koliko vas
-        dolazi i sto vas čeka.
+        slušate s ulice. Popunite{" "}
+        <Link
+          href="/rezervacije/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          online formu
+        </Link>{" "}
+        i recite koliko vas dolazi.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Parkinga oko kafane ima dovoljno, pa ni to nije briga. Četvrtkom radimo

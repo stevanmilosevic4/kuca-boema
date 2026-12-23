@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/proslave/" },
   title: "Kafana za proslave Beograd",
   description:
-    "Kafana za proslave u Beogradu — rođendani, krštenja i porodična slavlja u kafani Kuća Boema u Rakovici. Domaća kuhinja i živa muzika. 060 500 9551.",
+    "Kafana za proslave u Beogradu — rođendani, krštenja i porodična slavlja u kafani Kuća Boema u Rakovici. Domaća kuhinja i živa muzika. Rezervišite online.",
 };
 
 export default function ProslavePage() {
@@ -46,13 +46,22 @@ export default function ProslavePage() {
       </p>
 
       <div className="mt-10">
-        <a
-          href="tel:+381605009551"
+        <Link
+          href="/rezervacije/"
           className="inline-block rounded-full bg-gold px-8 py-3 font-medium text-wine-dark transition-transform hover:scale-105"
         >
-          Pozovite i zakažite: 060 500 9551
-        </a>
+          Rezervišite termin online
+        </Link>
       </div>
+      <p className="mt-4 text-sm text-ink-soft">
+        Za više od 15 osoba meni dogovaramo telefonom:{" "}
+        <a
+          href="tel:+381605009551"
+          className="text-wine underline decoration-gold underline-offset-4"
+        >
+          060 500 9551
+        </a>
+      </p>
 
       <p className="mt-8 text-ink-soft">
         Za manja društva —{" "}
