@@ -18,6 +18,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   // Apsolutna osnova za OG slike i linkove pri deljenju.
   metadataBase: new URL("https://kucaboema.rs"),
+  // Potvrda vlasništva za Bing Webmaster Tools — ne brisati.
+  verification: { other: { "msvalidate.01": "F2CF6C55D2B3BCF0212F218A4802A933" } },
   // Title ≤60: primarna ključna reč "kafana Kuća Boema" na početku.
   title: {
     default: "Kafana Kuća Boema — boemska kafana u Rakovici, Beograd",

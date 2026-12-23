@@ -123,7 +123,7 @@ export default function EnglishMenuPage() {
 
           <div className="mt-16 text-center">
             <Link
-              href="/rezervacije/"
+              href="/rezervacije/?lang=en"
               className="inline-block rounded-full bg-gold px-8 py-3 font-medium text-wine-dark transition-transform hover:scale-105"
             >
               Book a table online

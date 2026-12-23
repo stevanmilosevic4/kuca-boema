@@ -1,14 +1,16 @@
 "use client";
 
-// Obaveštenje o kolačićima + analitika (Microsoft Clarity).
-// Clarity se učitava TEK kada posetilac klikne "Prihvatam" (pristanak po ZZPL-u).
+// Obaveštenje o kolačićima + analitika (Google Analytics i Microsoft Clarity).
+// Oba se učitavaju TEK kada posetilac klikne "Prihvatam" (pristanak po ZZPL-u).
 // Izbor se pamti u localStorage i može da se promeni klikom na "Kolačići" u dnu strane.
 
 import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
 import { usePathname } from "next/navigation";
+import { landingUtm } from "@/lib/utm";
 
 const CLARITY_ID = "zx68wo4e2x";
+const GA_ID = "G-5YE0T96MDQ";
 const STORAGE_KEY = "kb-cookie-consent";
 
 type Choice = "granted" | "denied";
@@ -50,8 +52,53 @@ function loadClarity() {
   document.head.appendChild(s);
 }
 
-function clearClarityCookies() {
-  for (const name of ["_clck", "_clsk"]) {
+function gaLoaded(): boolean {
+  const w = window as unknown as Record<string, unknown>;
+  return typeof w.gtag === "function";
+}
+
+function loadGa() {
+  if (gaLoaded()) return;
+  const w = window as unknown as Record<string, unknown>;
+  const dataLayer = (w.dataLayer as unknown[] | undefined) ?? [];
+  w.dataLayer = dataLayer;
+  // gtag mora da ubaci baš `arguments` objekat, ne običan niz.
+  const gtag: (...args: unknown[]) => void = function () {
+    // eslint-disable-next-line prefer-rest-params
+    dataLayer.push(arguments);
+  };
+  w.gtag = gtag;
+
+  // Ako je gost prihvatio kolačiće tek na drugoj strani, UTM više nije u
+  // adresi — zato ga prosleđujemo sa prve strane.
+  const utm = landingUtm();
+  const campaign: Record<string, string> = {};
+  if (utm.utm_source) campaign.campaign_source = utm.utm_source;
+  if (utm.utm_medium) campaign.campaign_medium = utm.utm_medium;
+  if (utm.utm_campaign) campaign.campaign_name = utm.utm_campaign;
+  if (utm.utm_content) campaign.campaign_content = utm.utm_content;
+  if (utm.utm_term) campaign.campaign_term = utm.utm_term;
+
+  gtag("js", new Date());
+  gtag("config", GA_ID, {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    ...campaign,
+  });
+
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+  document.head.appendChild(s);
+}
+
+function loadAnalytics() {
+  loadClarity();
+  loadGa();
+}
+
+function clearAnalyticsCookies() {
+  for (const name of ["_clck", "_clsk", "_ga", "_ga_" + GA_ID.slice(2)]) {
     document.cookie = name + "=; Max-Age=0; path=/";
     document.cookie = name + "=; Max-Age=0; path=/; domain=.kucaboema.rs";
   }
@@ -85,7 +132,7 @@ export default function Template({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const saved = readChoice();
-    if (saved === "granted") loadClarity();
+    if (saved === "granted") loadAnalytics();
     setOpen(saved === null);
     setReady(true);
   }, []);
@@ -94,11 +141,11 @@ export default function Template({ children }: { children: ReactNode }) {
     saveChoice(v);
     setOpen(false);
     if (v === "granted") {
-      loadClarity();
+      loadAnalytics();
     } else {
-      clearClarityCookies();
-      // Ako je Clarity već radio u ovoj poseti, osveži stranu da se ugasi.
-      if (clarityLoaded()) window.location.reload();
+      clearAnalyticsCookies();
+      // Ako je analitika već radila u ovoj poseti, osveži stranu da se ugasi.
+      if (clarityLoaded() || gaLoaded()) window.location.reload();
     }
   }
 

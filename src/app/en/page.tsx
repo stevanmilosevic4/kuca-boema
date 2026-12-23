@@ -173,7 +173,7 @@ export default function EnglishPage() {
       <p className="mt-3 text-ink-soft leading-relaxed">
         Fill in the short{" "}
         <Link
-          href="/rezervacije/"
+          href="/rezervacije/?lang=en"
           className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
         >
           online booking form
