@@ -63,6 +63,7 @@ const restaurantSchema = {
   servesCuisine: "Serbian",
   image: "https://kucaboema.rs/logo/og.jpg",
   telephone: "+381605009551",
+  email: "office@kucaboema.rs",
   // Drugi broj (fiksni) — isti kao na strani Kontakt.
   contactPoint: [
     {

@@ -28,7 +28,7 @@ export default function Contact() {
           Rezervišite online
         </Link>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2">
           <a
             href="tel:+381605009551"
             className="rounded-sm border border-gold/30 bg-cream/5 p-6 transition-colors hover:bg-cream/10"
@@ -58,8 +58,16 @@ export default function Contact() {
             </p>
             <p className="mt-2 text-cream">@kucaboema</p>
           </a>
+          <a
+            href="mailto:office@kucaboema.rs"
+            className="rounded-sm border border-gold/30 bg-cream/5 p-6 transition-colors hover:bg-cream/10"
+          >
+            <p className="text-sm uppercase tracking-widest text-gold-soft">
+              Email
+            </p>
+            <p className="mt-2 text-cream">office@kucaboema.rs</p>
+          </a>
         </div>
-
       </div>
     </section>
   );
