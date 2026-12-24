@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { langPair } from "@/data/pages";
 
 const links = [
   { href: "/#specijalitet", label: "Specijalitet" },
@@ -13,29 +14,36 @@ const links = [
   { href: "/#kontakt", label: "Kontakt" },
 ];
 
+const linksEn = [
+  { href: "/en/", label: "Home" },
+  { href: "/en/menu/", label: "Menu" },
+  { href: "/en/family-lunch/", label: "Family lunch" },
+  { href: "/en/celebrations/", label: "Celebrations" },
+];
+
 export default function Navbar() {
   const [open, setOpen] = useState(false);
 
-  // Dugme za jezik: na srpskim stranama vodi na engleski, i obrnuto.
-  // Jelovnik ima svoju englesku verziju, ostale strane idu na /en/.
+  // Dugme za jezik: vodi na istu stranu na drugom jeziku ako postoji
+  // (src/data/pages.ts), inače na početnu tog jezika.
   const pathname = usePathname() || "/";
-  const isEn = pathname.startsWith("/en");
+  const path = pathname.endsWith("/") ? pathname : pathname + "/";
+  const isEn = path.startsWith("/en/");
+  const pair = langPair(path);
   const lang = isEn
-    ? {
-        label: "SR",
-        title: "Srpski",
-        href: pathname.startsWith("/en/menu") ? "/jelovnik/" : "/",
-      }
-    : {
-        label: "EN",
-        title: "English",
-        href: pathname.startsWith("/jelovnik") ? "/en/menu/" : "/en/",
-      };
+    ? { label: "SR", title: "Srpski", href: pair?.sr ?? "/" }
+    : { label: "EN", title: "English", href: pair?.en ?? "/en/" };
+
+  // Na engleskim stranama i linkovi u meniju su na engleskom.
+  const navLinks = isEn ? linksEn : links;
+  const reserve = isEn
+    ? { href: "/en/reservations/", label: "Book a table" }
+    : { href: "/rezervacije/", label: "Rezervacije" };
 
   return (
     <header className="sticky top-0 z-50 border-b border-gold/30 bg-wine-dark/95 text-cream backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
-        <Link href="/#vrh" className="flex items-center gap-3 leading-none">
+        <Link href={isEn ? "/en/" : "/#vrh"} className="flex items-center gap-3 leading-none">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/logo/kucica.png"
@@ -55,7 +63,7 @@ export default function Navbar() {
 
         {/* Desktop links */}
         <ul className="hidden items-center gap-8 md:flex">
-          {links.map((l) => (
+          {navLinks.map((l) => (
             <li key={l.href}>
               <Link
                 href={l.href}
@@ -67,10 +75,10 @@ export default function Navbar() {
           ))}
           <li>
             <Link
-              href="/rezervacije/"
+              href={reserve.href}
               className="rounded-full border border-gold px-4 py-1.5 text-sm font-medium text-gold-soft transition-colors hover:bg-gold hover:text-wine-dark"
             >
-              Rezervacije
+              {reserve.label}
             </Link>
           </li>
         </ul>
@@ -104,7 +112,7 @@ export default function Navbar() {
       {/* Mobile menu */}
       {open && (
         <ul className="space-y-1 border-t border-gold/20 px-5 pb-4 pt-2 md:hidden">
-          {links.map((l) => (
+          {navLinks.map((l) => (
             <li key={l.href}>
               <Link
                 href={l.href}
@@ -117,11 +125,11 @@ export default function Navbar() {
           ))}
           <li>
             <Link
-              href="/rezervacije/"
+              href={reserve.href}
               onClick={() => setOpen(false)}
               className="mt-2 inline-block rounded-full border border-gold px-4 py-2 text-sm font-medium text-gold-soft"
             >
-              Rezervacije
+              {reserve.label}
             </Link>
           </li>
         </ul>

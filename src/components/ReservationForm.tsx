@@ -11,20 +11,21 @@ const FORM_ORIGIN = "https://kuca-boema-rezervacije.stevanmilosevic00.workers.de
 
 // Formi prosleđujemo jezik (?lang=en) i UTM oznake, da aplikacija za
 // rezervacije može da upiše odakle je gost došao.
-function formUrl(): string {
+// Na /en/reservations/ jezik je uvek engleski (lang="en").
+function formUrl(forceLang?: "sr" | "en"): string {
   const p = new URLSearchParams({ embed: "1", ...landingUtm() });
-  const lang = new URLSearchParams(window.location.search).get("lang");
+  const lang = forceLang ?? new URLSearchParams(window.location.search).get("lang");
   if (lang === "en" || lang === "sr") p.set("lang", lang);
   return `${FORM_ORIGIN}/rezervacije/?${p.toString()}`;
 }
 
 const noSubscribe = () => () => {};
 
-export default function ReservationForm() {
+export default function ReservationForm({ lang }: { lang?: "sr" | "en" } = {}) {
   const frame = useRef<HTMLIFrameElement>(null);
   const sent = useRef(false);
   const [height, setHeight] = useState(1100);
-  const src = useSyncExternalStore(noSubscribe, formUrl, () => undefined);
+  const src = useSyncExternalStore(noSubscribe, () => formUrl(lang), () => undefined);
 
   useEffect(() => {
     const onMessage = (e: MessageEvent) => {
@@ -55,7 +56,7 @@ export default function ReservationForm() {
     <iframe
       ref={frame}
       src={src}
-      title="Online rezervacija stola"
+      title={lang === "en" ? "Book a table online" : "Online rezervacija stola"}
       loading="eager"
       className="block w-full rounded-sm border border-gold/30 bg-cream"
       style={{ height }}

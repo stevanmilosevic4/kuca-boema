@@ -24,8 +24,9 @@ export default function Post() {
       <p className="mb-4 text-ink-soft leading-relaxed">
         Ako se pitate gde na boemsko veče u Beogradu, a ne mili vam se gužva u
         centru, imamo predlog. Kuća Boema u Rakovici, u Hasanaginice 8a,
-        otvorena je 2024. i već nosi ocenu 4,9 na Google-u. Četvrtkom od 19h sviraju tamburaši, petkom od 20h je živa muzika, rakija je domaća, a pečenje
-        se vadi iz peći svakog dana u 15h.
+        otvorena je 2024. Četvrtkom od 19h sviraju tamburaši, petkom od 20h je
+        živa muzika, rakija je domaća, a pečenje se vadi iz peći oko 15h,
+        svakog dana osim ponedeljka.
       </p>
       <p className="mb-4 text-ink-soft leading-relaxed">
         Boemsko veče nije spisak tačaka, ali ima svoj red: prvo rakija, pa
@@ -48,10 +49,10 @@ export default function Post() {
         Praseće bajaderice — glavni čin večeri
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Naš specijalitet su praseće bajaderice. Prase se prvo otkosti, pa tek
+        Naš specijalitet su praseće bajadere. Prase se prvo otkosti, pa tek
         onda peče, i na sto stiže pečenje bez ijedne kosti — samo meso i
-        hrskava korica. Vruće je svakog dana od 15h, a kilogram je 4.400
-        dinara, taman za društvo koje je došlo da sedi.
+        hrskava korica. Vruće je oko 15h, a kilogram je 4.400 dinara, bez
+        kostiju (100 g = 440 dinara), taman za društvo koje je došlo da sedi.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Ko nije za prasetinu, ima kud: jagnjeće pečenje, teletina ispod sača,
@@ -76,8 +77,9 @@ export default function Post() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Ne mora svako boemsko veče da se traži u centru grada. U Rakovici nema
-        gužve ni kruženja u potrazi za mestom — javnog parkinga oko kafane ima
-        dovoljno. Za tople večeri tu je bašta.
+        gužve. Ispred kafane ima mesta za 6–7 automobila, a u okolini dosta javnog
+        parkinga, i preko puta. Za tople večeri tu je bašta, a ko voli
+        razgovor, dobija mirniji sto, dalje od muzike.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Ako dolazite s društvom, na vreme{" "}

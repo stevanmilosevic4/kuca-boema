@@ -1,3 +1,5 @@
+import { facts } from "@/data/site";
+
 const hours = [
   { day: "Ponedeljak", time: "Neradno" },
   { day: "Utorak – Subota", time: "09:00 – 23:00" },
@@ -43,7 +45,7 @@ export default function Visit() {
             <address className="mt-3 not-italic text-ink-soft leading-relaxed">
               Hasanaginice 8a
               <br />
-              Rakovica, Beograd
+              Rakovica, 11090 Beograd
             </address>
             <a
               href="https://maps.app.goo.gl/LbJMdimcwjd8ATsN8"
@@ -56,16 +58,20 @@ export default function Visit() {
 
             <ul className="mt-8 space-y-2 text-ink-soft">
               <li className="flex items-center gap-3">
-                <span aria-hidden="true">🌿</span> Bašta — uživajte napolju kad
+                <span aria-hidden="true">🌿</span> Bašta za oko 30 gostiju, kad
                 je lepo vreme
               </li>
-              <li className="flex items-center gap-3">
-                <span aria-hidden="true">🅿️</span> Javnog parkinga oko kafane
-                ima sasvim dovoljno
+              <li className="flex gap-3">
+                <span aria-hidden="true">🅿️</span> {facts.sr.parking}
               </li>
-              <li className="flex items-center gap-3">
-                <span aria-hidden="true">📦</span> Sva jela možete naručiti i
-                za poneti — pozovite unapred
+              <li className="flex gap-3">
+                <span aria-hidden="true">🪑</span> {facts.sr.capacity}
+              </li>
+              <li className="flex gap-3">
+                <span aria-hidden="true">💳</span> {facts.sr.amenities}
+              </li>
+              <li className="flex gap-3">
+                <span aria-hidden="true">📦</span> {facts.sr.takeaway}
               </li>
             </ul>
           </div>

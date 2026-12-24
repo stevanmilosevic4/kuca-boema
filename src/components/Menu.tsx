@@ -1,5 +1,12 @@
 import Link from "next/link";
 import { menuHighlights } from "@/data/menu";
+import MenuList from "./MenuList";
+
+const sections = menuHighlights.map((c) => ({
+  id: c.id,
+  title: c.title,
+  items: c.items,
+}));
 
 // Sekcija na početnoj prikazuje izbor iz ponude;
 // kompletan jelovnik (sva jela i pića) je na /jelovnik.
@@ -21,34 +28,7 @@ export default function Menu() {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-x-14 gap-y-12 md:grid-cols-2">
-          {menuHighlights.map((category) => (
-            <div key={category.id}>
-              <h3 className="font-display text-2xl text-gold-soft">
-                {category.title}
-              </h3>
-              <div className="mt-2 mb-5 h-px w-full bg-gold/25" />
-              <ul className="space-y-4">
-                {category.items.map((item) => (
-                  <li key={item.name} className="flex items-baseline gap-3">
-                    <div className="min-w-0">
-                      <p className="text-cream">{item.name}</p>
-                      {item.description && (
-                        <p className="text-sm text-cream/55">
-                          {item.description}
-                        </p>
-                      )}
-                    </div>
-                    <span className="mx-1 flex-1 border-b border-dotted border-gold/30" />
-                    <span className="whitespace-nowrap font-medium text-gold-soft">
-                      {item.price}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
+        <MenuList sections={sections} lang="sr" headingLevel={3} />
 
         <div className="mt-14 text-center">
           <Link
@@ -57,6 +37,15 @@ export default function Menu() {
           >
             Kompletan jelovnik
           </Link>
+          <p className="mt-5 text-cream/70">
+            <Link href="/jelovnik/#posna-jela" className="underline decoration-gold/50 underline-offset-4 hover:text-gold-soft">
+              Posna jela
+            </Link>{" "}
+            ·{" "}
+            <Link href="/porodicni-rucak/" className="underline decoration-gold/50 underline-offset-4 hover:text-gold-soft">
+              Porodični ručak
+            </Link>
+          </p>
         </div>
       </div>
     </section>

@@ -1,10 +1,22 @@
 // Kompletan jelovnik — preuzet sa kucaboema.rs/menu (jul 2026),
 // transliterovan na latinicu. Sve cene su u dinarima, sa PDV-om.
 
+// Datum kada su cene poslednji put stvarno proverene sa restoranom.
+// Menjati SAMO posle provere jelovnika.
+export const MENU_CHECKED = { sr: "11. jul 2026.", en: "11 July 2026", iso: "2026-07-11" };
+
+// Oznake: posno (potvrdio restoran), riba (samo u dane kad je riba
+// dozvoljena), preporuka kuće.
+export type MenuTag = "posno" | "riba" | "preporuka";
+
 export type MenuItem = {
   name: string;
   description?: string;
-  price: string;
+  /** Cena u dinarima. null = cena još nije potvrđena, ne prikazuje se. */
+  price: string | null;
+  tags?: MenuTag[];
+  /** Kratka napomena ispod opisa (npr. šta je posno). */
+  note?: string;
 };
 
 export type MenuCategory = {
@@ -19,9 +31,9 @@ export const menu: MenuCategory[] = [
     title: "Pečenje ★",
     items: [
       {
-        name: "Praseće pečenje bez kosti 1 kg",
+        name: "Praseće bajadere bez kostiju 1 kg",
         description:
-          "Naš čuveni specijalitet — vruće praseće bajadere svakim danom u 15h",
+          "1 kg, bez kostiju · 100 g = 440 dinara. Specijalitet kuće, vruće oko 15h, svakog dana osim ponedeljka",
         price: "4.400",
       },
       { name: "Teletina ispod sača 300 g", price: "1.750" },
@@ -32,9 +44,33 @@ export const menu: MenuCategory[] = [
     id: "dorucak",
     title: "Doručak",
     items: [
-      { name: "Uštipci slani", description: "kajmak, ajvar, sir", price: "650" },
-      { name: "Uštipci slatki", description: "džem, eurokrem/nutela", price: "650" },
+      {
+        name: "Uštipci slani",
+        description: "kajmak, ajvar, sir",
+        price: "650",
+        tags: ["posno"],
+        note: "Posni uz ajvar. Kajmak i sir nisu posni.",
+      },
+      {
+        name: "Uštipci slatki",
+        description: "džem, eurokrem/nutela",
+        price: "650",
+        tags: ["posno"],
+        note: "Posni uz džem. Eurokrem nije posan.",
+      },
       { name: "Domaća pita", description: "sir ili sir-zelje", price: "790" },
+      {
+        name: "Posna pita sa pečurkama",
+        description: "u pitu ide ulje",
+        price: null,
+        tags: ["posno", "preporuka"],
+      },
+      {
+        name: "Posna pita sa krompirom",
+        description: "u pitu ide ulje",
+        price: null,
+        tags: ["posno"],
+      },
       { name: "Omlet po želji", price: "450" },
       { name: "Jaja na oko sa kobasicom", price: "550" },
       { name: "Kačamak", price: "450" },
@@ -80,8 +116,16 @@ export const menu: MenuCategory[] = [
     id: "rostilj",
     title: "Jela sa roštilja",
     items: [
-      { name: "Ćevapi 300 g", price: "1.190" },
-      { name: "Pljeskavica 300 g", price: "1.190" },
+      {
+        name: "Ćevapi 300 g",
+        description: "na žaru, 300 g · mogu i na kajmaku",
+        price: "1.190",
+      },
+      {
+        name: "Pljeskavica 300 g",
+        description: "na žaru, 300 g · može i na kajmaku",
+        price: "1.190",
+      },
       { name: "Ćevapi na kajmaku 350 g", price: "1.290" },
       { name: "Pljeskavica na kajmaku 350 g", price: "1.290" },
       { name: "Dimljene kobasice 300 g", price: "990" },
@@ -135,10 +179,10 @@ export const menu: MenuCategory[] = [
     id: "riba",
     title: "Riba",
     items: [
-      { name: "File dimljene pastrmke 350 g", price: "1.750" },
-      { name: "Lignje na žaru 250 g", price: "1.690" },
-      { name: "File lososa 250 g", price: "1.790" },
-      { name: "Morska riba 1 kg", price: "5.000" },
+      { name: "File dimljene pastrmke 350 g", price: "1.750", tags: ["riba"] },
+      { name: "Lignje na žaru 250 g", price: "1.690", tags: ["posno"] },
+      { name: "File lososa 250 g", price: "1.790", tags: ["riba"] },
+      { name: "Morska riba 1 kg", price: "5.000", tags: ["riba"] },
     ],
   },
   {

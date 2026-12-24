@@ -10,13 +10,12 @@ import Faq from "@/components/Faq";
 import Visit from "@/components/Visit";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import FamilyLunch from "@/components/FamilyLunch";
+import { pageAlternates } from "@/data/pages";
 
 // Kanonska adresa početne + veza ka engleskoj verziji.
 export const metadata: Metadata = {
-  alternates: {
-    canonical: "/",
-    languages: { sr: "/", en: "/en/" },
-  },
+  alternates: pageAlternates("/"),
 };
 
 export default function Home() {
@@ -28,6 +27,7 @@ export default function Home() {
         <Signature />
         <About />
         <Menu />
+        <FamilyLunch />
         <Gallery />
         <InstagramFeed />
         <Faq />

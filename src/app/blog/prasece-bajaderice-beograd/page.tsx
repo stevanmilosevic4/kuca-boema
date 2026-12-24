@@ -5,9 +5,9 @@ import PageShell from "@/components/PageShell";
 // Primarna ključna reč: "praseće bajaderice"
 export const metadata: Metadata = {
   alternates: { canonical: "/blog/prasece-bajaderice-beograd/" },
-  title: "Praseće bajaderice — pečenje bez kosti",
+  title: "Praseće bajadere (bajaderice) — pečenje bez kostiju",
   description:
-    "Praseće bajaderice u Kući Boema: prase se prvo otkosti, pa peče. Vruće svakog dana u 15h u Rakovici. Za poneti na kilo uz poziv unapred.",
+    "Praseće bajadere u Kući Boema: prase se prvo otkosti, pa peče. Vruće oko 15h, svakog dana osim ponedeljka, u Rakovici. 4.400 din/kg, bez kostiju.",
 };
 
 export default function Post() {
@@ -17,24 +17,28 @@ export default function Post() {
         Boemske priče
       </p>
       <h1 className="font-display text-4xl text-wine sm:text-5xl">
-        Praseće bajaderice — pečenje bez kosti koje izlazi vruće u 15h
+        Praseće bajadere — pečenje bez kostiju, vruće oko 15h
       </h1>
       <div className="rule-gold my-6 max-w-xs" />
 
+      <p className="mb-4 text-lg text-ink-soft leading-relaxed">
+        <strong>Praseća bajadera</strong> je praseće pečenje bez kostiju: prase
+        se prvo otkosti, pa se peče, a na sto stiže isečeno na pune komade.
+      </p>
       <p className="mb-4 text-ink-soft leading-relaxed">
         Svaka kafana ima jelo po kome se pamti. Kod nas su to praseće
         bajaderice — praseće pečenje bez ijedne kosti. Prase se prvo strpljivo
         otkosti, pa tek onda ide na pečenje. Na sto stiže čisto, sočno meso pod
-        hrskavom koricom. Bez kosti, bez rasipanja, bez rvanja s nožem.
+        hrskavom koricom. Bez kostiju, bez rasipanja, bez rvanja s nožem.
       </p>
       <p className="mb-4 text-ink-soft leading-relaxed">
         U Kući Boema u Rakovici to nije samo stavka na jelovniku. To je ritual.
-        Svakog dana u 15h bajaderice izlaze vruće iz peći, a miris pečenja se
-        oseti pre nego što uđete u baštu.
+        Oko 15h, svakog dana osim ponedeljka, bajaderice izlaze vruće iz peći,
+        a miris pečenja se oseti pre nego što uđete u baštu.
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
-        Šta su praseće bajaderice i zašto baš bez kosti
+        Šta su praseće bajadere i zašto baš bez kostiju
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Postupak je jednostavan da se ispriča, a zahtevan da se uradi. Prase se
@@ -43,18 +47,18 @@ export default function Post() {
         se glave okreću za poslužavnikom.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Zašto bez kosti? Zato što je svaki zalogaj — zalogaj. Nema traženja
+        Zašto bez kostiju? Zato što je svaki zalogaj — zalogaj. Nema traženja
         mesa oko kosti, nema polomljenih komada na tanjiru. Pečenje se seče na
         uredne, pune komade, kao bajadere na kocke — lepo za oko, lako za ruku.
         Kad služite goste, ta razlika se vidi na trpezi i pamti se posle.
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
-        Svakog dana u 15h — vruće iz peći
+        Oko 15h — vruće iz peći
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Kod nas se zna red. Bajaderice izlaze vruće svakog dana u 15h —
-        ponedeljkom odmaramo i mi i peć. Stalni gosti to znaju, pa dođu koji
+        Kod nas se zna red. Bajaderice izlaze vruće oko 15h, svakog dana osim
+        ponedeljka, kad odmaramo i mi i peć. Stalni gosti to znaju, pa dođu koji
         minut ranije, naruče domaću rakiju, šljivu ili dunju, uzmu malo kajmaka
         i pršute za početak. A onda stigne ono glavno.
       </p>
@@ -70,19 +74,20 @@ export default function Post() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Dostavu nemamo. Ali sve iz naše kuhinje možete poneti sa sobom — samo
-        je važno da pozovete unapred. Praseće bajaderice idu i na kilo, po
-        4.400 dinara za kilogram, pa mnogi kod nas naručuju pečenje za slavu,
+        je važno da pozovete unapred. Praseće bajadere idu i na kilo, po 4.400
+        dinara za kilogram bez kostiju (100 g = 440 dinara), pa mnogi kod nas naručuju pečenje za slavu,
         krštenje ili rođendan kod kuće.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         A ako slavlje pravite kod nas, meni dogovaramo zajedno — od predjela do
         domaćih oblandi i bajadera za kraj. Za slave po dogovoru spremamo i
-        posnu trpezu. Bašta i sala primaju i veće društvo, a parkinga oko
-        kafane ima dovoljno, pa niko ne mora da kruži.
+        posnu trpezu. Unutra staje oko 80 gostiju, u bašti oko 30. Ispred
+        kafane ima mesta za 6–7 automobila, a u okolini dosta javnog parkinga,
+        i preko puta.
       </p>
 
       <p className="mt-8 text-ink-soft leading-relaxed">
-        Bajaderice izlaze u tri — dođite u Hasanaginice 8a u Rakovici, a sto
+        Bajaderice izlaze oko tri — dođite u Hasanaginice 8a u Rakovici, a sto
         najlakše sačuvate preko{" "}
         <Link
           href="/rezervacije/"
@@ -99,6 +104,13 @@ export default function Post() {
           className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
         >
           kompletan jelovnik
+        </Link>
+        ,{" "}
+        <Link
+          href="/slave/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          slave
         </Link>{" "}
         ili{" "}
         <Link

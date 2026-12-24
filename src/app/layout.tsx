@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
+import { site } from "@/data/site";
 
 // Display serif for headings, clean sans for body.
 const playfair = Playfair_Display({
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
   },
   // Description ≤155, sa primarnom ključnom reči i USP-om.
   description:
-    "Kuća Boema, restoran i kafana u Rakovici, Beograd — domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Rezervišite sto online.",
+    "Kuća Boema, restoran i kafana u Rakovici, Beograd: domaća kuhinja, praseće bajadere bez kostiju, vruće oko 15h (osim ponedeljka), i živa muzika.",
   keywords: [
     "kafana Kuća Boema",
     "Kuća Boema Beograd",
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kuća Boema — restoran i kafana u Rakovici, Beograd",
     description:
-      "Restoran i kafana u Rakovici: domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Hasanaginice 8a.",
+      "Restoran i kafana u Rakovici: domaća kuhinja, praseće bajadere bez kostiju, vruće oko 15h svakog dana osim ponedeljka, i živa muzika. Hasanaginice 8a.",
     locale: "sr_RS",
     type: "website",
     images: ["/logo/og.jpg"],
@@ -64,8 +65,8 @@ const restaurantSchema = {
     "Restoran i boemska kafana u Rakovici, Beograd — domaća kuhinja, praseće bajadere (pečenje bez kostiju) i živa muzika.",
   servesCuisine: "Serbian",
   image: "https://kucaboema.rs/logo/og.jpg",
-  telephone: "+381605009551",
-  email: "office@kucaboema.rs",
+  telephone: site.phone.tel,
+  email: site.email,
   // Drugi broj (fiksni) — isti kao na strani Kontakt.
   contactPoint: [
     {
@@ -83,10 +84,10 @@ const restaurantSchema = {
   ],
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Hasanaginice 8a",
-    addressLocality: "Beograd",
-    addressRegion: "Rakovica",
-    postalCode: "11090",
+    streetAddress: site.address.street,
+    addressLocality: site.address.district,
+    addressRegion: site.address.city,
+    postalCode: site.address.postalCode,
     addressCountry: "RS",
   },
   geo: {
@@ -115,23 +116,27 @@ const restaurantSchema = {
     "@type": "ReserveAction",
     target: "https://kucaboema.rs/rezervacije/",
   },
+  // Unutra oko 80 gostiju; bašta (oko 30) je opisana u amenityFeature.
+  maximumAttendeeCapacity: site.capacity.inside,
   amenityFeature: [
-    {
-      "@type": "LocationFeatureSpecification",
-      name: "Bašta (sedenje napolju)",
-      value: true,
-    },
-    {
-      "@type": "LocationFeatureSpecification",
-      name: "Javni parking u okolini",
-      value: true,
-    },
-    {
-      "@type": "LocationFeatureSpecification",
-      name: "Naručivanje za poneti",
-      value: true,
-    },
-  ],
+    ["Bašta, oko 30 mesta (sedenje napolju)", true],
+    ["Dve povezane sale unutra, oko 80 mesta", true],
+    ["Stolovi se spajaju za veliko društvo", true],
+    ["Mirniji stolovi, dalje od muzike (na zahtev pri rezervaciji)", true],
+    ["Stolice za decu", true],
+    ["Besplatan Wi-Fi", true],
+    ["Psi su dobrodošli", true],
+    ["Parking na ulici: 6–7 mesta ispred kafane i javni parking u okolini", true],
+    ["Privatan parking (mesto se ne može rezervisati)", false],
+    ["Naručivanje za poneti", true],
+    ["Dostava", false],
+  ].map(([name, value]) => ({
+    "@type": "LocationFeatureSpecification",
+    name,
+    value,
+  })),
+  paymentAccepted: "Kartice",
+  currenciesAccepted: "RSD",
   priceRange: "$$",
   url: "https://kucaboema.rs/",
   hasMenu: "https://kucaboema.rs/jelovnik/",

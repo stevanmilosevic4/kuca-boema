@@ -49,8 +49,8 @@ export default function Post() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Uz šampanjac se slavi, ali uz starogradsku se živi: teleća čorba za
-        početak, pa naše praseće bajaderice — pečenje bez kosti koje svakim
-        danom u 15h izlazi vruće — ili nešto sa žara, od ćevapa na kajmaku do
+        početak, pa naše praseće bajadere — pečenje bez kostiju koje je vruće
+        oko 15h, svakog dana osim ponedeljka — ili nešto sa žara, od ćevapa na kajmaku do
         gurmanske pljeskavice. Uz to čašica domaće šljive ili dunje, a za sam
         kraj palačinke ili oblande uz domaću kafu.
       </p>
@@ -68,8 +68,9 @@ export default function Post() {
         >
           online formu
         </Link>{" "}
-        i recite koliko vas stiže. Parkinga oko kafane ima dovoljno, a leti se
-        pesma najlepše čuje iz bašte.
+        i recite koliko vas stiže. Ispred kafane ima mesta za 6–7 automobila, a u okolini dosta javnog
+        parkinga, i preko puta. Leti se pesma
+        najlepše čuje iz bašte.
       </p>
 
       <p className="mt-8 text-ink-soft leading-relaxed">

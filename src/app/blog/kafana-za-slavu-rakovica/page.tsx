@@ -29,8 +29,7 @@ export default function Post() {
       </p>
       <p className="mb-4 text-ink-soft leading-relaxed">
         Otvorili smo 2024. i od tada se kod nas već slavilo, krštavalo i
-        pevalo. Kafana je mlada, ali slava je slava — red se zna. Gosti su nam
-        na Google-u dali ocenu 4,9, a mi se i dalje
+        pevalo. Kafana je mlada, ali slava je slava — red se zna. I dalje se
         ponašamo kao da je svaka slava prva.
       </p>
 
@@ -67,11 +66,13 @@ export default function Post() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Za slavu vam odvojimo deo sale, samo za vaše goste. Društvo od deset
-        ili od četrdeset — dogovorimo se. Slavski kolač i žito donesete svoje,
-        mesto na stolu ih čeka. Leti radi i bašta, a parkinga oko kafane ima
-        dovoljno, pa niko ne kruži po kraju. Padne li vam slava u četvrtak,
+        ili od četrdeset — dogovorimo se. Može i zatvorena proslava, samo za
+        vaše društvo, do 80 gostiju. Slavski kolač i žito donesete svoje,
+        mesto na stolu ih čeka. Leti radi i bašta. Ispred kafane ima mesta za 6–7 automobila, a u okolini dosta javnog
+        parkinga, i preko puta. Padne li vam slava u četvrtak,
         dobijate i tamburaše, od 19 časova. Petkom od 20 časova sviraju
-        klavijature, uz pevača i pevačicu. Isto važi
+        klavijature, uz pevača i pevačicu, i tada je muzika uračunata u cenu.
+        Isto važi
         za krštenja i rođendane: meni po dogovoru, vaš deo sale i domaćinski
         red.
       </p>
@@ -94,8 +95,9 @@ export default function Post() {
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Slavite kod kuće, a kuvanje vas mrzi? Sva jela možete poručiti za
-        poneti uz poziv unapred — i pečenje na kilo. Praseće je 4.400, jagnjeće
-        3.800 dinara za kilogram. Dostavu nemamo, ali pečenje vas čeka toplo i
+        poneti uz poziv unapred — i pečenje na kilo. Praseće bajadere su 4.400
+        dinara za kilogram, bez kostiju, a jagnjeće pečenje 3.800 dinara za
+        kilogram. Dostavu nemamo, ali pečenje vas čeka toplo i
         spakovano.
       </p>
 
@@ -117,6 +119,13 @@ export default function Post() {
           className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
         >
           kompletan jelovnik
+        </Link>
+        ,{" "}
+        <Link
+          href="/posna-hrana/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          posna jela
         </Link>{" "}
         ili{" "}
         <Link

@@ -5,9 +5,9 @@ import PageShell from "@/components/PageShell";
 // Primarna ključna reč: "gde jesti pečenje u Beogradu"
 export const metadata: Metadata = {
   alternates: { canonical: "/blog/gde-jesti-pecenje-u-beogradu/" },
-  title: "Gde jesti pečenje u Beogradu — vodič iz kafane",
+  title: "Pečenje na kilo, bez kostiju — gde jesti pečenje u Beogradu",
   description:
-    "Gde jesti pečenje u Beogradu? U Kući Boema u Rakovici bajaderice bez kosti izlaze vruće svakog dana u 15h. Jagnjetina, teletina ispod sača, za poneti.",
+    "Pečenje na kilo, bez kostiju, u Rakovici: praseće bajadere 4.400 din/kg, vruće oko 15h svakog dana osim ponedeljka. Za poneti uz poziv unapred.",
 };
 
 export default function Post() {
@@ -21,12 +21,44 @@ export default function Post() {
       </h1>
       <div className="rule-gold my-6 max-w-xs" />
 
+      <section
+        aria-label="Kratak odgovor"
+        className="mb-8 rounded-sm border border-gold/40 bg-cream p-6"
+      >
+        <h2 className="font-display text-xl text-wine">Ukratko</h2>
+        <ul className="mt-3 space-y-1 text-ink-soft leading-relaxed">
+          <li>
+            <strong>Šta:</strong> praseće bajadere, pečenje bez kostiju. Prase
+            se prvo otkosti, pa peče.
+          </li>
+          <li>
+            <strong>Gde:</strong> Kuća Boema, Hasanaginice 8a, Rakovica,
+            Beograd.
+          </li>
+          <li>
+            <strong>Kada je vruće:</strong> oko 15h, svakog dana osim
+            ponedeljka.
+          </li>
+          <li>
+            <strong>Cena:</strong> 4.400 dinara za 1 kg, bez kostiju (100 g =
+            440 dinara).
+          </li>
+          <li>
+            <strong>Za poneti:</strong> pečenje na kilo, uz poziv unapred na{" "}
+            <a href="tel:+381605009551" className="text-wine underline decoration-gold underline-offset-4">
+              060 500 9551
+            </a>
+            .
+          </li>
+        </ul>
+      </section>
+
       <p className="mb-4 text-ink-soft leading-relaxed">
         Pitanje gde jesti pečenje u Beogradu deli goste na dva tabora. Jedni
         jure poznate adrese u centru, drugi znaju da se najbolje prase peče
         tamo gde se ne žuri. Mi u Kući Boema, u Hasanaginice 8a u Rakovici,
         spadamo u ove druge. Kod nas pečenje nije jedna stavka na meniju — ono
-        je razlog što se svakog dana u 15h zna dokle miriše naša ulica.
+        je razlog što se oko 15h zna dokle miriše naša ulica.
       </p>
       <p className="mb-4 text-ink-soft leading-relaxed">
         Otvorili smo se 2024. i od prvog dana držimo jedno pravilo: pečenje se
@@ -47,13 +79,15 @@ export default function Post() {
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
-        Praseće bajaderice: pečenje bez kosti, vruće u 15h
+        Praseće bajadere: pečenje bez kostiju, vruće oko 15h
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Naš specijalitet je jednostavan na papiru, a redak u praksi. Prase se
         prvo celo otkosti, pa tek onda peče. Tako nastaju praseće bajaderice —
         pečenje bez ijedne kosti, koje se seče kao kolač i jede bez borbe.
-        Vruće izlaze svakog dana u 15h, a kilogram je 4.400 dinara.
+        Vruće su oko 15h, svakog dana osim ponedeljka. Kilogram je 4.400
+        dinara, bez kostiju, a 100 grama 440 dinara. Kilogram je skuplji nego
+        kod pečenja sa kostima, jer kosti ne plaćate.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Ako ste više za jagnjetinu, jagnjeće pečenje je 3.800 dinara po
@@ -77,13 +111,13 @@ export default function Post() {
         Zašto baš Rakovica
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Zato što se do nas lako stiže, a parkinga oko kafane ima dovoljno — bez
-        kruženja i nervoze. Kad je lepo vreme, sedi se u bašti. Četvrtkom od 19h
+        Zato što se do nas lako stiže. Ispred kafane ima mesta za 6–7
+        automobila, a u okolini dosta javnog parkinga, i preko puta. Privatan
+        parking nemamo, pa mesto ne može da se rezerviše. Kad je lepo vreme, sedi se u bašti. Četvrtkom od 19h
         sviraju tamburaši, petkom od 20h je živa muzika, pa se ručak ume
         pretvoriti u
         veče. Radimo od utorka do subote od 9 do 23h, nedeljom od 10 do 20h, a
-        ponedeljkom se odmaramo. Gosti su nam na Google-u dali ocenu 4,9. Ne
-        hvalimo se, samo kažemo.
+        ponedeljkom se odmaramo.
       </p>
 
       <p className="mt-8 text-ink-soft leading-relaxed">
@@ -104,6 +138,13 @@ export default function Post() {
           className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
         >
           kompletan jelovnik
+        </Link>
+        ,{" "}
+        <Link
+          href="/porodicni-rucak/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          porodični ručak
         </Link>{" "}
         ili{" "}
         <Link

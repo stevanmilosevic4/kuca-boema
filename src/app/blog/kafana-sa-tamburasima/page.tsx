@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/kafana-sa-tamburasima/" },
   title: "Kafana sa tamburašima u Beogradu",
   description:
-    "Kafana sa tamburašima u Beogradu — Kuća Boema u Rakovici. Tamburaši četvrtkom od 19h, starogradske pesme, pečenje i domaća rakija. Rezervišite sto.",
+    "Kafana sa tamburašima u Rakovici, Beograd: tamburaši četvrtkom od 19h, mirniji stolovi dalje od muzike, praseće bajadere bez kostiju i domaća rakija.",
 };
 
 export default function Post() {
@@ -41,7 +41,11 @@ export default function Post() {
         Četvrtkom oko sedam uveče kafana promeni ritam. Tamburaši uđu tiho, gotovo
         neprimetno, i krenu od stola do stola. Prvo neka lagana starogradska,
         tek da se probije led. Onda neko iz ugla naruči svoju pesmu — i gotovo,
-        tihih stolova više nema.
+        više se ne zna ko sluša, a ko peva.
+      </p>
+      <p className="mt-3 text-ink-soft leading-relaxed">
+        Volite muziku, ali i razgovor? Imamo mirnijih stolova, dalje od
+        muzike. Samo to napišite u napomeni kad rezervišete.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Pevaju se starogradske i boemske pesme. One koje svi znamo napamet i
@@ -55,9 +59,9 @@ export default function Post() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Uz tamburu ide ozbiljna trpeza. Za početak meze: kajmak, pršuta,
-        čvarci. Onda naše praseće bajaderice — pečenje bez kosti koje se seče
-        bez muke, vruće svakog dana od 15 časova, pa ga četvrtkom uveče slobodno
-        tražite. Ko je za roštilj, tu su ćevapi na kajmaku, boemski ražnjić i
+        čvarci. Onda naše praseće bajadere — pečenje bez kostiju koje se seče
+        bez muke, vruće oko 15h svakog dana osim ponedeljka, pa ga četvrtkom
+        uveče slobodno tražite. Ko je za roštilj, tu su ćevapi na kajmaku, boemski ražnjić i
         gurmanska pljeskavica.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
@@ -82,7 +86,9 @@ export default function Post() {
         i recite koliko vas dolazi.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Parkinga oko kafane ima dovoljno, pa ni to nije briga. Četvrtkom radimo
+        Nalazimo se u Rakovici, u Hasanaginice 8a. Ispred kafane ima mesta za
+        6–7 automobila, a u okolini dosta javnog parkinga, i preko puta.
+        Privatan parking nemamo, pa mesto ne može da se rezerviše. Četvrtkom radimo
         od 9 ujutru do 23 časa, ali za muziku važi jedno pravilo — dođite pre
         sedam, smestite se, poručite meze i sačekajte prvu pesmu na miru. Ostalo prepustite tamburašima.
       </p>
@@ -101,6 +107,13 @@ export default function Post() {
           className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
         >
           kompletan jelovnik
+        </Link>
+        ,{" "}
+        <Link
+          href="/proslave/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          proslave
         </Link>{" "}
         ili{" "}
         <Link

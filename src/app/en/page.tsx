@@ -2,17 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
 import SetLang from "@/components/SetLang";
+import { faqEn, faqSchema } from "@/data/faq";
+import { facts, site } from "@/data/site";
+import { pageAlternates } from "@/data/pages";
 
 // English page for visitors and English-language search / AI assistants.
-// Facts mirror the Serbian homepage — keep both in sync.
+// Facts come from src/data/site.ts and src/data/faq.ts — the same source
+// as the Serbian pages.
 export const metadata: Metadata = {
-  title: "Traditional Serbian restaurant in Belgrade",
+  title: "Traditional Serbian restaurant in Rakovica, Belgrade",
   description:
-    "Kuća Boema is a traditional Serbian restaurant (kafana) in Rakovica, Belgrade: boneless roast pork, grill, home cooking and live music on Thursdays and Fridays. Book online.",
-  alternates: {
-    canonical: "/en/",
-    languages: { sr: "/", en: "/en/" },
-  },
+    "Kuća Boema is a Serbian restaurant and kafana in Rakovica, Belgrade: boneless roast pork, grill, home cooking, fasting dishes and live music on Thursdays and Fridays.",
+  alternates: pageAlternates("/en/"),
   openGraph: {
     title: "Kuća Boema — traditional Serbian restaurant in Belgrade",
     description:
@@ -23,65 +24,19 @@ export const metadata: Metadata = {
   },
 };
 
-const faqEn = [
-  {
-    q: "Where is Kuća Boema?",
-    a: "Kuća Boema is at Hasanaginice 8a, in the Rakovica district of Belgrade, Serbia.",
-  },
-  {
-    q: "What are the opening hours?",
-    a: "Tuesday to Saturday 09:00–23:00, Sunday 10:00–20:00. Closed on Mondays.",
-  },
-  {
-    q: "What is the house specialty?",
-    a: "Boneless roast pork (praseće pečenje bez kosti), served fresh and hot every day at around 15:00.",
-  },
-  {
-    q: "What else is on the menu?",
-    a: "Traditional Serbian home cooking: grilled ćevapi and pljeskavica, sarma, mućkalica, beef goulash, stuffed peppers, veal baked under the bell, roast lamb, Karađorđeva schnitzel, cold platters with kajmak, prosciutto and kulen, fish, salads and homemade desserts. Breakfast is served too.",
-  },
-  {
-    q: "Is there live music?",
-    a: "Yes. On Thursdays from 19:00, tamburica players perform. On Fridays from 20:00 there is live music with a keyboard player, a male singer and a female singer.",
-  },
-  {
-    q: "How do I book a table?",
-    a: "Book online with the form at kucaboema.rs/rezervacije. It takes about a minute.",
-  },
-  {
-    q: "Can I order takeaway?",
-    a: "Yes. Every dish can be ordered to take away. Please call ahead on +381 60 500 9551.",
-  },
-  {
-    q: "Do you host celebrations?",
-    a: "Yes. Birthdays, christenings, family gatherings and slava (the Serbian family saint's day), also for larger groups. The menu is agreed in advance.",
-  },
-  {
-    q: "Is there parking?",
-    a: "Yes. There is plenty of public parking around the restaurant.",
-  },
-];
-
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  inLanguage: "en",
-  mainEntity: faqEn.map((f) => ({
-    "@type": "Question",
-    name: f.q,
-    acceptedAnswer: { "@type": "Answer", text: f.a },
-  })),
-};
+const en = facts.en;
+const link = "text-wine underline decoration-gold underline-offset-4 hover:text-gold";
+const schema = faqSchema(faqEn, "en");
 
 export default function EnglishPage() {
   return (
-    <PageShell>
+    <PageShell lang="en">
       <SetLang lang="en" />
       <p className="mb-3 text-sm uppercase tracking-[0.3em] text-gold">
         Kuća Boema · Rakovica · Belgrade
       </p>
       <h1 className="font-display text-4xl text-wine sm:text-5xl">
-        Traditional Serbian restaurant in Belgrade
+        Traditional Serbian restaurant in Rakovica, Belgrade
       </h1>
       <div className="rule-gold my-6 max-w-xs" />
 
@@ -93,17 +48,17 @@ export default function EnglishPage() {
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
-        House specialty: boneless roast pork
+        House specialty: praseće bajadere, boneless roast pork
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Our best-known dish is boneless roast pork with a crisp crust. It
-        comes out fresh and hot every day at around 15:00. You can eat in or
-        order it to take away.
+        The pig is deboned first and then roasted, so it comes to the table
+        with a crisp crust and no bones. It is hot {en.roastHot}. Price:{" "}
+        {en.roastPrice}. You can eat in or take it away by the kilo.
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/galerija/sm/prasece-bajaderice-tanjir.jpg"
-        alt="Boneless roast pork at Kuća Boema, Belgrade"
+        alt="Praseće bajadere, boneless roast pork, on a plate at Kuća Boema"
         loading="lazy"
         className="mt-6 w-full max-w-md rounded-sm border border-gold/30"
       />
@@ -117,8 +72,8 @@ export default function EnglishPage() {
       </p>
       <ul className="mt-3 list-disc space-y-1 pl-5 text-ink-soft leading-relaxed">
         <li>
-          <strong>From the grill:</strong> ćevapi, pljeskavica (Serbian
-          burger), rolled pork loin (vešalica) and mixed grill platters.
+          <strong>From the grill:</strong> ćevapi and pljeskavica (300 g, also
+          with kajmak), rolled pork loin (vešalica) and mixed grill.
         </li>
         <li>
           <strong>Slow-cooked dishes:</strong> sarma (stuffed cabbage rolls),
@@ -134,8 +89,13 @@ export default function EnglishPage() {
           čvarci, aged cheese, veal soup and homemade pie.
         </li>
         <li>
-          <strong>Also:</strong> fish, fresh Serbian salads, homemade
-          desserts, and breakfast with uštipci (fried dough) and kačamak.
+          <strong>Fasting (posno):</strong> fasting pie with mushrooms (house
+          recommendation) or potatoes, fasting uštipci with ajvar or jam,
+          grilled squid, and fish on days when fish is allowed.
+        </li>
+        <li>
+          <strong>Also:</strong> fresh Serbian salads, homemade desserts, and
+          breakfast with uštipci (fried dough) and kačamak.
         </li>
       </ul>
 
@@ -143,10 +103,26 @@ export default function EnglishPage() {
         Live music on Thursdays and Fridays
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        On Thursdays from 19:00, tamburica players perform. On Fridays from
-        20:00 we have live music with a keyboard player, a male singer and a
-        female singer. Please book a
-        table in advance.
+        {en.music} {en.quietTables}
+      </p>
+
+      <h2 className="mt-10 font-display text-2xl text-wine">Space and comfort</h2>
+      <ul className="mt-3 list-disc space-y-1 pl-5 text-ink-soft leading-relaxed">
+        <li>{en.capacity}</li>
+        <li>{en.tables}</li>
+        <li>{en.amenities}</li>
+        <li>{en.parking}</li>
+      </ul>
+      <p className="mt-3 text-ink-soft leading-relaxed">
+        Coming with children or grandparents? See{" "}
+        <Link href="/en/family-lunch/" className={link}>
+          family lunch
+        </Link>
+        . Planning a slava, birthday or christening? See{" "}
+        <Link href="/en/celebrations/" className={link}>
+          celebrations
+        </Link>
+        .
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
@@ -158,34 +134,24 @@ export default function EnglishPage() {
         <li>Monday: closed</li>
       </ul>
       <address className="mt-4 not-italic text-ink-soft leading-relaxed">
-        Hasanaginice 8a, Rakovica, 11090 Belgrade, Serbia
+        {en.address}
       </address>
-      <a
-        href="https://maps.app.goo.gl/LbJMdimcwjd8ATsN8"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-2 inline-block text-wine underline decoration-gold underline-offset-4 hover:text-gold"
-      >
+      <a href={site.maps} target="_blank" rel="noopener noreferrer" className={`mt-2 inline-block ${link}`}>
         Open in Google Maps →
       </a>
 
       <h2 className="mt-10 font-display text-2xl text-wine">Reservations</h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Fill in the short{" "}
-        <Link
-          href="/rezervacije/?lang=en"
-          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
-        >
+        <Link href="/en/reservations/" className={link}>
           online booking form
         </Link>{" "}
-        and tell us when you are coming and how many of you there are.
+        and tell us when you are coming and how many of you there are.{" "}
+        {en.confirmation}
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         The{" "}
-        <Link
-          href="/en/menu/"
-          className="text-wine underline decoration-gold underline-offset-4"
-        >
+        <Link href="/en/menu/" className={link}>
           full menu with prices
         </Link>{" "}
         is available in English. Prices are in Serbian dinars (RSD).
@@ -198,14 +164,24 @@ export default function EnglishPage() {
         {faqEn.map((f) => (
           <div key={f.q} className="py-4">
             <dt className="font-medium text-wine">{f.q}</dt>
-            <dd className="mt-1 leading-relaxed text-ink-soft">{f.a}</dd>
+            <dd className="mt-1 leading-relaxed text-ink-soft">
+              {f.a}
+              {f.link && (
+                <>
+                  {" "}
+                  <Link href={f.link.href} className={link}>
+                    {f.link.label}
+                  </Link>
+                </>
+              )}
+            </dd>
           </div>
         ))}
       </dl>
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
     </PageShell>
   );

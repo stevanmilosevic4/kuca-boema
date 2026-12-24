@@ -16,7 +16,7 @@ const posts = [
   },
   {
     slug: "prasece-bajaderice-beograd",
-    title: "Praseće bajaderice — pečenje bez kosti koje izlazi vruće u 15h",
+    title: "Praseće bajadere — pečenje bez kostiju, vruće oko 15h",
   },
   {
     slug: "gde-jesti-pecenje-u-beogradu",

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/najbolja-boemska-kafana-u-beogradu/" },
   title: "Najbolja boemska kafana u Beogradu",
   description:
-    "Šta čini najbolju boemsku kafanu u Beogradu? Domaća kuhinja, tambura i domaćinski red — otkrijte zašto gosti daju Kući Boema ocenu 4,9.",
+    "Šta čini pravu boemsku kafanu? Domaća kuhinja, tambura četvrtkom i domaćinski red. Kuća Boema u Rakovici i njene praseće bajadere bez kostiju.",
 };
 
 export default function Post() {
@@ -25,8 +25,8 @@ export default function Post() {
         Kad neko pita gde je najbolja boemska kafana u Beogradu, odgovor se ne
         meri zvezdicama, već osećajem: da li vas dočekaju kao svog, da li
         miriše pečenje, i da li se pesma zapeva sama od sebe. Upravo takvu
-        kafanu smo izgradili u Rakovici — a da li smo uspeli, najbolje govore
-        gosti: na Google-u nam stoji ocena 4,9.
+        kafanu smo pokušali da napravimo u Rakovici, a da li smo uspeli,
+        najbolje znaju gosti.
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
@@ -45,13 +45,14 @@ export default function Post() {
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
-        Ritual koji nas izdvaja: bajaderice u 15h
+        Ritual koji nas izdvaja: bajadere oko 15h
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Svaka kafana ima nešto svoje. Naše je pečenje bez kosti — praseće
-        bajaderice, koje svakim danom u 15h izlaze vruće iz peći. Prase se
+        Svaka kafana ima nešto svoje. Naše je pečenje bez kostiju — praseće
+        bajadere, koje oko 15h, svakog dana osim ponedeljka, izlaze vruće iz
+        peći. Prase se
         prvo otkosti, pa peče, pa se seče na uredne komade koji se jedu bez
-        ikakve borbe. Stalni gosti već znaju: ko dođe u tri, jede najbolje.
+        ikakve borbe. Stalni gosti već znaju: ko dođe oko tri, jede ga vrućeg.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Četvrtkom od 19h stižu tamburaši sa starogradskim pesmama, a petkom od 20h živa muzika uz klavijature, pevača i pevačicu, pa se od
@@ -64,7 +65,8 @@ export default function Post() {
       <p className="mt-3 text-ink-soft leading-relaxed">
         Boemi jesu u imenu, ali kod nas se pre svega jede: porodični ručkovi
         nedeljom, slave i krštenja u delu sale samo za vaše društvo, bašta kad
-        je lepo vreme. Parkinga oko kafane ima dovoljno. Radimo od utorka do
+        je lepo vreme. Ispred kafane ima mesta za 6–7 automobila, a u okolini dosta javnog
+        parkinga, i preko puta. Radimo od utorka do
         subote 09–23h, nedeljom 10–20h; ponedeljkom smo zatvoreni.
       </p>
 

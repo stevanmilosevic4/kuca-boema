@@ -2,12 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
 import ReservationForm from "@/components/ReservationForm";
+import GoodToKnow from "@/components/GoodToKnow";
+import { pageAlternates } from "@/data/pages";
+import { facts } from "@/data/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/rezervacije/" },
-  title: "Rezervišite svoj sto",
+  alternates: pageAlternates("/rezervacije/"),
+  title: "Rezervacija stola online",
   description:
-    "Rezervišite sto u restoranu Kuća Boema u Rakovici, Beograd — online, za minut. Utorak–subota 09–23h, nedelja 10–20h.",
+    "Rezervišite sto u Kući Boema u Rakovici online, za minut. Potvrdu dobijate porukom ili pozivom. Utorak–subota 09–23h, nedelja 10–20h.",
 };
 
 export default function RezervacijePage() {
@@ -28,6 +31,8 @@ export default function RezervacijePage() {
         ranije.
       </p>
 
+      <GoodToKnow lang="sr" />
+
       <div className="my-8">
         <ReservationForm />
       </div>
@@ -36,21 +41,28 @@ export default function RezervacijePage() {
         Radno vreme i adresa
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Utorak–subota 09–23h, nedelja 10–20h (ponedeljak neradan).
+        {facts.sr.hours}
         <br />
-        Hasanaginice 8a, Rakovica, Beograd.
+        {facts.sr.address}.
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
         Naručivanje za poneti
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Dostavu nemamo, ali sva jela — uključujući pečenje na kilo — možete
-        naručiti i pokupiti spremno u dogovoreno vreme.
+        Dostavu nemamo, ali sva jela, pa i pečenje na kilo, možete naručiti
+        unapred i pokupiti spremno u dogovoreno vreme.
       </p>
 
       <p className="mt-8 text-ink-soft">
-        Planirate veće društvo?{" "}
+        Dolazite sa porodicom? Pogledajte{" "}
+        <Link
+          href="/porodicni-rucak/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          porodični ručak
+        </Link>
+        . Planirate veće društvo?{" "}
         <Link
           href="/proslave/"
           className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"

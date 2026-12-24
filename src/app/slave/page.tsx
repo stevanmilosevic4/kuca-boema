@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageShell from "@/components/PageShell";
+import { pageAlternates } from "@/data/pages";
+import { facts } from "@/data/site";
 
 // Primarna ključna reč: "restoran za slavu Beograd"
 export const metadata: Metadata = {
-  alternates: { canonical: "/slave/" },
+  alternates: pageAlternates("/slave/"),
   title: "Restoran za slavu Beograd",
   description:
-    "Restoran za slavu u Beogradu — Kuća Boema u Rakovici. Sarma, pečenje i posna trpeza po dogovoru, za celu porodicu. Rezervišite online.",
+    "Restoran za slavu u Rakovici, Beograd: do 80 gostiju, sarma, praseće bajadere bez kostiju i posna trpeza po dogovoru. Pozovite za cenu.",
 };
 
 export default function SlavePage() {
@@ -33,9 +35,34 @@ export default function SlavePage() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Meni slažemo zajedno sa vama: sarma, praseće i jagnjeće pečenje,
-        domaće čorbe, pite i salate — a po potrebi spremamo i posnu trpezu.
-        Naš specijalitet, praseće pečenje bez kostiju, na slavama je uvek
-        prvi prazan tanjir.
+        domaće čorbe, pite i salate. Naš specijalitet su praseće bajadere,
+        pečenje bez kostiju.
+      </p>
+
+      <h2 className="mt-10 font-display text-2xl text-wine">
+        Posna slavska trpeza
+      </h2>
+      <p className="mt-3 text-ink-soft leading-relaxed">
+        Pada li vam slava u post, spremamo posnu trpezu po dogovoru. Posna
+        jela koja imamo:
+      </p>
+      <ul className="mt-3 list-disc space-y-1 pl-5 text-ink-soft marker:text-gold">
+        <li>posna pita sa pečurkama (preporuka kuće)</li>
+        <li>posna pita sa krompirom</li>
+        <li>posni uštipci sa ajvarom ili džemom</li>
+        <li>lignje na žaru</li>
+        <li>riba, za dane kada je riba dozvoljena</li>
+      </ul>
+      <p className="mt-3 text-ink-soft leading-relaxed">
+        U pitu ide ulje, pa je birajte za dane kada je ulje dozvoljeno. Više
+        na strani{" "}
+        <Link
+          href="/posna-hrana/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          posna hrana
+        </Link>
+        .
       </p>
 
       <h2 className="mt-10 font-display text-2xl text-wine">
@@ -43,8 +70,9 @@ export default function SlavePage() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Pored slava, ugostili smo mnoga krštenja, rođendane i porodične
-        ručkove. Za veće društvo organizujemo deo sale samo za vas — recite
-        nam broj gostiju i datum, mi sređujemo ostalo.
+        ručkove. {facts.sr.capacity} {facts.sr.tables} Proslava može biti i
+        zatvorena, samo za vaše društvo, do 80 gostiju. Petkom je živa muzika
+        uračunata u cenu. Cenu dogovaramo zajedno, pa nas pozovite.
       </p>
 
       <div className="mt-10">

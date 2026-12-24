@@ -2,49 +2,30 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { menu } from "@/data/menu";
+import MenuList from "@/components/MenuList";
+import FastingBox from "@/components/FastingBox";
+import { MENU_CHECKED } from "@/data/menu";
+import { menuSchema, menuSections } from "@/data/menu-view";
+import { facts, site } from "@/data/site";
+import { pageAlternates } from "@/data/pages";
 
-// Primarna ključna reč: "restoran domaće kuhinje Beograd"
+// Ljudi traže "jelovnik rakovica": naslov ima Jelovnik, Rakovicu i cene.
 export const metadata: Metadata = {
-  alternates: {
-    canonical: "/jelovnik/",
-    languages: { sr: "/jelovnik/", en: "/en/menu/" },
-  },
-  title: "Jelovnik — restoran domaće kuhinje",
+  alternates: pageAlternates("/jelovnik/"),
+  title: { absolute: "Jelovnik i cene — Kuća Boema, restoran u Rakovici" },
   description:
-    "Jelovnik kafane Kuća Boema u Rakovici — restoran domaće kuhinje u Beogradu: praseće pečenje bez kosti, roštilj, gotova jela, salate i domaći dezerti.",
+    "Jelovnik sa cenama restorana Kuća Boema u Rakovici: praseće bajadere bez kostiju, roštilj, gotova jela, posna jela, salate, dezerti i pića.",
 };
 
-// Menu JSON-LD — jela i cene čitljivi za Google i AI asistente.
-// Generiše se iz istog izvora kao vidljiv jelovnik (src/data/menu.ts).
-const menuSchema = {
-  "@context": "https://schema.org",
-  "@type": "Menu",
-  name: "Jelovnik — Kuća Boema",
-  url: "https://kucaboema.rs/jelovnik/",
-  inLanguage: "sr",
-  hasMenuSection: menu.map((c) => ({
-    "@type": "MenuSection",
-    name: c.title.replace("★", "").trim(),
-    hasMenuItem: c.items.map((i) => ({
-      "@type": "MenuItem",
-      name: i.name,
-      ...(i.description ? { description: i.description } : {}),
-      offers: {
-        "@type": "Offer",
-        price: i.price.replace(/\./g, ""),
-        priceCurrency: "RSD",
-      },
-    })),
-  })),
-};
+const sections = menuSections("sr");
+const schema = menuSchema("sr");
 
 export default function JelovnikPage() {
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(menuSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <Navbar />
       <main className="flex-1 bg-wine-dark py-16 text-cream">
@@ -54,20 +35,32 @@ export default function JelovnikPage() {
               Restoran domaće kuhinje · Rakovica
             </p>
             <h1 className="font-display text-4xl text-cream sm:text-5xl">
-              Jelovnik
+              Jelovnik i cene
             </h1>
             <div className="mx-auto my-6 h-px w-40 bg-gold/60" />
-            <p className="mx-auto max-w-xl text-cream/70">
-              Srpska kuhinja kakva se pamti — specijaliteti kuće, roštilj i
-              pečenje, domaća rakija i vinska karta. Sve cene su u dinarima
-              (RSD), sa PDV-om. Vruće praseće bajadere — svakim danom u 15h.
-              Sva jela možete naručiti i za poneti: 060 500 9551.
+            <p className="mx-auto max-w-xl text-cream/75">
+              Srpska kuhinja kakva se pamti: pečenje, roštilj, gotova jela,
+              domaća rakija i vinska karta. Sve cene su u dinarima (RSD), sa
+              PDV-om.
+            </p>
+            <p className="mx-auto mt-3 max-w-xl text-cream/75">
+              Praseće bajadere su vruće {facts.sr.roastHot}:{" "}
+              {facts.sr.roastPrice}. {facts.sr.takeaway} Telefon:{" "}
+              <a href={`tel:${site.phone.tel}`} className="text-gold-soft underline underline-offset-4">
+                {site.phone.display}
+              </a>
+              .
+            </p>
+            <p className="mt-4 text-sm text-cream/55">
+              Cene proverene: <time dateTime={MENU_CHECKED.iso}>{MENU_CHECKED.sr}</time>
             </p>
           </div>
 
+          <FastingBox lang="sr" />
+
           {/* brzi skok po kategorijama */}
-          <nav className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-2">
-            {menu.map((c) => (
+          <nav aria-label="Kategorije jelovnika" className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-2">
+            {sections.map((c) => (
               <a
                 key={c.id}
                 href={`#${c.id}`}
@@ -78,34 +71,7 @@ export default function JelovnikPage() {
             ))}
           </nav>
 
-          <div className="mt-14 grid gap-x-14 gap-y-12 md:grid-cols-2">
-            {menu.map((category) => (
-              <div key={category.id} id={category.id}>
-                <h2 className="font-display text-2xl text-gold-soft">
-                  {category.title}
-                </h2>
-                <div className="mt-2 mb-5 h-px w-full bg-gold/25" />
-                <ul className="space-y-4">
-                  {category.items.map((item) => (
-                    <li key={item.name} className="flex items-baseline gap-3">
-                      <div className="min-w-0">
-                        <p className="text-cream">{item.name}</p>
-                        {item.description && (
-                          <p className="text-sm text-cream/55">
-                            {item.description}
-                          </p>
-                        )}
-                      </div>
-                      <span className="mx-1 flex-1 border-b border-dotted border-gold/30" />
-                      <span className="whitespace-nowrap font-medium text-gold-soft">
-                        {item.price}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          <MenuList sections={sections} lang="sr" />
 
           <div className="mt-16 text-center">
             <Link
@@ -114,6 +80,20 @@ export default function JelovnikPage() {
             >
               Rezervišite sto
             </Link>
+            <p className="mt-6 text-cream/70">
+              Dolazite sa porodicom?{" "}
+              <Link href="/porodicni-rucak/" className="underline decoration-gold/50 underline-offset-4 hover:text-gold-soft">
+                Porodični ručak
+              </Link>{" "}
+              ·{" "}
+              <Link href="/posna-hrana/" className="underline decoration-gold/50 underline-offset-4 hover:text-gold-soft">
+                Posna hrana
+              </Link>{" "}
+              ·{" "}
+              <Link href="/proslave/" className="underline decoration-gold/50 underline-offset-4 hover:text-gold-soft">
+                Proslave
+              </Link>
+            </p>
             <p className="mt-6">
               <Link
                 href="/"

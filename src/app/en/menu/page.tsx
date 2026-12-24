@@ -3,56 +3,32 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SetLang from "@/components/SetLang";
-import { menu } from "@/data/menu";
-import { categoryEn, translateItem } from "@/data/menu-en";
+import MenuList from "@/components/MenuList";
+import FastingBox from "@/components/FastingBox";
+import { MENU_CHECKED } from "@/data/menu";
+import { menuSchema, menuSections } from "@/data/menu-view";
+import { facts, site } from "@/data/site";
+import { pageAlternates } from "@/data/pages";
 
 // English menu. Dishes and prices come from src/data/menu.ts (the same
 // source as /jelovnik/), so the two menus can never drift apart.
 export const metadata: Metadata = {
-  title: "Menu in English",
+  title: { absolute: "Menu and prices — Kuća Boema, restaurant in Rakovica, Belgrade" },
   description:
-    "Full menu of Kuća Boema, a traditional Serbian restaurant in Rakovica, Belgrade, in English: boneless roast pork, grill, home-cooked dishes, salads and drinks. Prices in RSD.",
-  alternates: {
-    canonical: "/en/menu/",
-    languages: { sr: "/jelovnik/", en: "/en/menu/" },
-  },
+    "Menu with prices at Kuća Boema in Rakovica, Belgrade: boneless roast pork (praseće bajadere), grill, home cooking, fasting dishes, salads and drinks.",
+  alternates: pageAlternates("/en/menu/"),
   openGraph: {
-    title: "Menu in English — Kuća Boema, Belgrade",
+    title: "Menu and prices — Kuća Boema, Belgrade",
     description:
-      "Boneless roast pork, grill, home-cooked Serbian dishes and drinks. Prices in Serbian dinars (RSD).",
+      "Boneless roast pork, grill, home-cooked Serbian dishes, fasting dishes and drinks. Prices in Serbian dinars (RSD).",
     locale: "en_GB",
     type: "website",
     images: ["/logo/og.jpg"],
   },
 };
 
-const menuEn = menu.map((c) => ({
-  id: c.id,
-  title: categoryEn[c.id] ?? c.title,
-  items: c.items.map((i) => ({ ...translateItem(i), price: i.price })),
-}));
-
-const menuSchema = {
-  "@context": "https://schema.org",
-  "@type": "Menu",
-  name: "Menu — Kuća Boema",
-  url: "https://kucaboema.rs/en/menu/",
-  inLanguage: "en",
-  hasMenuSection: menuEn.map((c) => ({
-    "@type": "MenuSection",
-    name: c.title.replace("★", "").trim(),
-    hasMenuItem: c.items.map((i) => ({
-      "@type": "MenuItem",
-      name: i.name,
-      ...(i.description ? { description: i.description } : {}),
-      offers: {
-        "@type": "Offer",
-        price: i.price.replace(/\./g, ""),
-        priceCurrency: "RSD",
-      },
-    })),
-  })),
-};
+const sections = menuSections("en");
+const schema = menuSchema("en");
 
 export default function EnglishMenuPage() {
   return (
@@ -60,7 +36,7 @@ export default function EnglishMenuPage() {
       <SetLang lang="en" />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(menuSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       <Navbar />
       <main className="flex-1 bg-wine-dark py-16 text-cream">
@@ -70,18 +46,29 @@ export default function EnglishMenuPage() {
               Traditional Serbian restaurant · Rakovica, Belgrade
             </p>
             <h1 className="font-display text-4xl text-cream sm:text-5xl">
-              Menu
+              Menu and prices
             </h1>
             <div className="mx-auto my-6 h-px w-40 bg-gold/60" />
-            <p className="mx-auto max-w-xl text-cream/70">
-              All prices are in Serbian dinars (RSD), tax included. Boneless
-              roast pork comes out hot every day at around 15:00. Every dish
-              can be ordered to take away: +381 60 500 9551.
+            <p className="mx-auto max-w-xl text-cream/75">
+              All prices are in Serbian dinars (RSD), tax included.
+            </p>
+            <p className="mx-auto mt-3 max-w-xl text-cream/75">
+              Praseće bajadere (boneless roast pork) are hot {facts.en.roastHot}:{" "}
+              {facts.en.roastPrice}. {facts.en.takeaway} Phone:{" "}
+              <a href={`tel:${site.phone.tel}`} className="text-gold-soft underline underline-offset-4">
+                {site.phone.intl}
+              </a>
+              .
+            </p>
+            <p className="mt-4 text-sm text-cream/55">
+              Prices checked: <time dateTime={MENU_CHECKED.iso}>{MENU_CHECKED.en}</time>
             </p>
           </div>
 
-          <nav className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-2">
-            {menuEn.map((c) => (
+          <FastingBox lang="en" />
+
+          <nav aria-label="Menu sections" className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-2">
+            {sections.map((c) => (
               <a
                 key={c.id}
                 href={`#${c.id}`}
@@ -92,42 +79,24 @@ export default function EnglishMenuPage() {
             ))}
           </nav>
 
-          <div className="mt-14 grid gap-x-14 gap-y-12 md:grid-cols-2">
-            {menuEn.map((category) => (
-              <div key={category.id} id={category.id}>
-                <h2 className="font-display text-2xl text-gold-soft">
-                  {category.title}
-                </h2>
-                <div className="mt-2 mb-5 h-px w-full bg-gold/25" />
-                <ul className="space-y-4">
-                  {category.items.map((item) => (
-                    <li key={item.name} className="flex items-baseline gap-3">
-                      <div className="min-w-0">
-                        <p className="text-cream">{item.name}</p>
-                        {item.description && (
-                          <p className="text-sm text-cream/55">
-                            {item.description}
-                          </p>
-                        )}
-                      </div>
-                      <span className="mx-1 flex-1 border-b border-dotted border-gold/30" />
-                      <span className="whitespace-nowrap font-medium text-gold-soft">
-                        {item.price}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          <MenuList sections={sections} lang="en" />
 
           <div className="mt-16 text-center">
             <Link
-              href="/rezervacije/?lang=en"
+              href="/en/reservations/"
               className="inline-block rounded-full bg-gold px-8 py-3 font-medium text-wine-dark transition-transform hover:scale-105"
             >
               Book a table online
             </Link>
+            <p className="mt-6 text-cream/70">
+              <Link href="/en/family-lunch/" className="underline decoration-gold/50 underline-offset-4 hover:text-gold-soft">
+                Family lunch
+              </Link>{" "}
+              ·{" "}
+              <Link href="/en/celebrations/" className="underline decoration-gold/50 underline-offset-4 hover:text-gold-soft">
+                Celebrations
+              </Link>
+            </p>
             <p className="mt-6">
               <Link
                 href="/en/"
@@ -139,7 +108,7 @@ export default function EnglishMenuPage() {
           </div>
         </div>
       </main>
-      <Footer />
+      <Footer lang="en" />
     </>
   );
 }

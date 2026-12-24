@@ -37,7 +37,7 @@ export default function Post() {
       <figure className="mb-8">
         <img
           src="/blog/domaca-pita-posna.jpg"
-          alt="Domaća pita Kuće Boema na drvenoj dasci"
+          alt="Domaća pita na drvenoj dasci, uz natpis: imamo i posnu, sa pečurkama ili krompirom"
           width={1200}
           height={900}
           className="h-auto w-full rounded-sm"
@@ -132,9 +132,17 @@ export default function Post() {
       </p>
 
       <p className="mt-8 text-ink-soft">
-        Pogledajte{" "}
+        Pogledajte sva{" "}
+        <Link href="/posna-hrana/" className={link}>
+          posna jela i cene
+        </Link>
+        ,{" "}
         <Link href="/jelovnik/" className={link}>
           jelovnik
+        </Link>
+        ,{" "}
+        <Link href="/slave/" className={link}>
+          slave
         </Link>{" "}
         ili{" "}
         <Link href="/rezervacije/" className={link}>

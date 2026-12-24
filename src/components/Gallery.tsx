@@ -13,19 +13,19 @@ type Photo = {
 const photos: Photo[] = [
   {
     src: "pecenje-na-raznju-priprema.jpg",
-    alt: "Priprema prasećeg pečenja na ražnju — restoran Kuća Boema, Rakovica",
+    alt: "Priprema prasećeg pečenja na ražnju, iznad žara",
   },
   {
     src: "prasece-pecenje-razanj.jpg",
-    alt: "Praseće pečenje na ražnju — specijalitet kafane Kuća Boema u Rakovici",
+    alt: "Praseće pečenje na ražnju, iznad žara",
   },
   {
     src: "konobar-cevapi-vesalica.jpg",
-    alt: "Ćevapi sa kajmakom i vešalica u sosu — jela sa roštilja",
+    alt: "Konobar nosi dva tanjira sa jelima sa roštilja i pomfritom",
   },
   {
     src: "biftek-sa-povrcem.jpg",
-    alt: "Biftek sa grilovanim povrćem — restoran Kuća Boema Beograd",
+    alt: "Biftek sa grilovanim povrćem",
   },
   {
     src: "gulas-sa-pireom-odozgo.jpg",
@@ -33,7 +33,7 @@ const photos: Photo[] = [
   },
   {
     src: "prasece-bajaderice-tanjir.jpg",
-    alt: "Praseće bajaderice, pečenje bez kostiju — Kuća Boema Beograd",
+    alt: "Praseće bajadere, pečenje bez kostiju, na tanjiru",
   },
   {
     src: "gurmanska-pljeskavica-pomfrit.jpg",
@@ -45,7 +45,7 @@ const photos: Photo[] = [
   },
   {
     src: "boemska-trpeza-vece.jpg",
-    alt: "Boemska trpeza uveče uz rakiju — atmosfera kafane u Beogradu",
+    alt: "Postavljen sto uveče: pita, jela od mesa i čašica rakije",
   },
   {
     src: "prasece-bajaderice-izbliza.jpg",
@@ -53,7 +53,7 @@ const photos: Photo[] = [
   },
   {
     src: "postavljen-sto-rostilj.jpg",
-    alt: "Postavljen sto sa jelima sa roštilja — kafana za proslave",
+    alt: "Postavljen sto sa pljeskavicom, kobasicama i pomfritom",
   },
   {
     src: "paradajz-salata-pecena-paprika.jpg",
@@ -61,23 +61,23 @@ const photos: Photo[] = [
   },
   {
     src: "domaca-trpeza-odozgo.jpg",
-    alt: "Domaća trpeza — pita, pečenje i predjela, restoran domaće kuhinje Beograd",
+    alt: "Domaća trpeza odozgo: pita, jela od mesa i salata",
   },
   {
     src: "prasece-bajaderice-porcija.jpg",
-    alt: "Porcija prasećih bajaderica — vruće svakim danom u 15h",
+    alt: "Porcija prasećih bajaderica, pečenje bez kostiju",
   },
   {
     src: "gulas-rakija-salata.jpg",
-    alt: "Gulaš uz domaću rakiju i šopsku salatu",
+    alt: "Gulaš i kuvano jelo u zemljanoj činiji, uz salatu i čašicu rakije",
   },
   {
     src: "hladna-predjela-plata.jpg",
-    alt: "Plata hladnih predjela — pršuta, kulen i sir",
+    alt: "Plata hladnih predjela na postavljenom stolu",
   },
   {
     src: "prasece-bajaderice-odozgo.jpg",
-    alt: "Praseće bajaderice odozgo — restoran u Rakovici, Kuća Boema",
+    alt: "Tanjir prasećih bajadera bez kostiju, odozgo",
   },
 ];
 

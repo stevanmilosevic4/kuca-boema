@@ -31,13 +31,14 @@ export const categoryEn: Record<string, string> = {
   "crna-vina": "Red wine",
 };
 
-type En = { name: string; description?: string };
+type En = { name: string; description?: string; note?: string };
 
 // Key: the Serbian name without its trailing size ("300 g", "0,25 l").
 const itemEn: Record<string, En> = {
-  "Praseće pečenje bez kosti": {
-    name: "Boneless roast pork",
-    description: "Our signature dish, served hot every day at around 15:00",
+  "Praseće bajadere bez kostiju": {
+    name: "Praseće bajadere, boneless roast pork",
+    description:
+      "1 kg, boneless · 100 g = 440 dinars. Our signature dish, hot at around 15:00, every day except Monday",
   },
   "Teletina ispod sača": { name: "Veal baked under the bell (ispod sača)" },
   "Jagnjeće pečenje": { name: "Roast lamb" },
@@ -45,10 +46,20 @@ const itemEn: Record<string, En> = {
   "Uštipci slani": {
     name: "Savoury uštipci (fried dough)",
     description: "with kajmak, ajvar and cheese",
+    note: "Fasting (posno) with ajvar. Kajmak and cheese are not.",
   },
   "Uštipci slatki": {
     name: "Sweet uštipci (fried dough)",
     description: "with jam or chocolate spread",
+    note: "Fasting (posno) with jam. Chocolate spread is not.",
+  },
+  "Posna pita sa pečurkama": {
+    name: "Fasting pie with mushrooms (posna pita)",
+    description: "made with oil",
+  },
+  "Posna pita sa krompirom": {
+    name: "Fasting pie with potatoes (posna pita)",
+    description: "made with oil",
   },
   "Domaća pita": {
     name: "Homemade pie",
@@ -79,8 +90,14 @@ const itemEn: Record<string, En> = {
   "Teleća čorba": { name: "Veal soup (čorba)" },
   "Domaća supa": { name: "Homemade soup" },
 
-  Ćevapi: { name: "Ćevapi (grilled minced-meat rolls)" },
-  Pljeskavica: { name: "Pljeskavica (Serbian burger patty)" },
+  Ćevapi: {
+    name: "Ćevapi (grilled minced-meat rolls)",
+    description: "grilled, 300 g · also available with kajmak",
+  },
+  Pljeskavica: {
+    name: "Pljeskavica (Serbian burger patty)",
+    description: "grilled, 300 g · also available with kajmak",
+  },
   "Ćevapi na kajmaku": { name: "Ćevapi with kajmak" },
   "Pljeskavica na kajmaku": { name: "Pljeskavica with kajmak" },
   "Dimljene kobasice": { name: "Smoked sausages" },
@@ -215,6 +232,7 @@ const SIZE = /\s(\d[\d,.]*\s?(?:g|kg|l))$/;
 export function translateItem(item: MenuItem): {
   name: string;
   description?: string;
+  note?: string;
 } {
   const m = item.name.match(SIZE);
   const base = m ? item.name.slice(0, m.index) : item.name;
@@ -224,6 +242,7 @@ export function translateItem(item: MenuItem): {
   return {
     name: size ? `${name}, ${size}` : name,
     description: en?.description ?? (en ? undefined : item.description),
+    note: en?.note ?? (en ? undefined : item.note),
   };
 }
 

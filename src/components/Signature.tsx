@@ -51,8 +51,8 @@ export default function Signature() {
           </ul>
 
           <p className="mt-6 inline-flex items-center gap-2 rounded-sm border border-gold/60 bg-gold/10 px-4 py-2 font-medium text-gold-soft">
-            <span aria-hidden="true">🔥</span> Vruće praseće bajadere — svakim
-            danom u 15h
+            <span aria-hidden="true">🔥</span> Vruće oko 15h, svakog dana osim
+            ponedeljka · 4.400 din/kg, bez kostiju
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -77,8 +77,8 @@ export default function Signature() {
           <div className="absolute inset-0 -rotate-2 overflow-hidden rounded-sm shadow-2xl">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={`${base}/specijaliteti/prasece-bajaderice.jpg`}
-              alt="Praseće bajaderice — specijalitet kafane Kuća Boema, Rakovica"
+              src={`${base}/specijaliteti/prasece-bajadere.jpg`}
+              alt="Praseće bajadere, pečenje bez kostiju, na drvenom tanjiru, uz korpu hleba"
               className="h-full w-full object-cover"
               loading="lazy"
             />
