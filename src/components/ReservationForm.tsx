@@ -22,6 +22,7 @@ const noSubscribe = () => () => {};
 
 export default function ReservationForm() {
   const frame = useRef<HTMLIFrameElement>(null);
+  const sent = useRef(false);
   const [height, setHeight] = useState(1100);
   const src = useSyncExternalStore(noSubscribe, formUrl, () => undefined);
 
@@ -29,6 +30,19 @@ export default function ReservationForm() {
     const onMessage = (e: MessageEvent) => {
       if (e.origin !== FORM_ORIGIN) return;
       const d = e.data as { type?: string; height?: number };
+      // Forma javi kad je rezervacija poslata. Brojimo je samo ako je gost
+      // prihvatio kolačiće (tada gtag i fbq postoje), i samo jednom.
+      if (d?.type === "kb-rezervacije-sent") {
+        if (sent.current) return;
+        sent.current = true;
+        const w = window as unknown as {
+          gtag?: (...args: unknown[]) => void;
+          fbq?: (...args: unknown[]) => void;
+        };
+        w.gtag?.("event", "generate_lead", { form_name: "rezervacija" });
+        w.fbq?.("track", "Lead", { content_name: "Rezervacija" });
+        return;
+      }
       if (d?.type === "kb-rezervacije-height" && typeof d.height === "number" && d.height > 200) {
         setHeight(Math.min(d.height, 5000));
       }
