@@ -89,9 +89,8 @@ export default function EnglishPage() {
           čvarci, aged cheese, veal soup and homemade pie.
         </li>
         <li>
-          <strong>Fasting (posno):</strong> fasting pie with mushrooms (house
-          recommendation) or potatoes, fasting uštipci with ajvar or jam,
-          grilled squid, and fish on days when fish is allowed.
+          <strong>Fasting (posno):</strong> {en.fastingList}, and fish on days
+          when fish is allowed.
         </li>
         <li>
           <strong>Also:</strong> fresh Serbian salads, homemade desserts, and

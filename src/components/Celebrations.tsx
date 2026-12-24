@@ -97,7 +97,7 @@ export const celebrationFaq: Record<Lang, FaqItem[]> = {
     { q: "Da li ima parkinga?", a: facts.sr.parking },
     {
       q: "Da li spremate posnu trpezu?",
-      a: "Spremamo, po dogovoru. Od posnih jela imamo posnu pitu sa pečurkama (preporuka kuće) i sa krompirom, posne uštipke sa ajvarom ili džemom, lignje na žaru i ribu za dane kada je riba dozvoljena.",
+      a: `Spremamo, po dogovoru. Posna jela: ${facts.sr.fastingList}. U dane kada je riba dozvoljena, tu je i riba.`,
     },
     {
       q: "Da li ima muzike?",
@@ -114,7 +114,7 @@ export const celebrationFaq: Record<Lang, FaqItem[]> = {
     { q: "Is there parking?", a: facts.en.parking },
     {
       q: "Do you prepare a fasting (posno) menu?",
-      a: "Yes, by arrangement. Our fasting dishes are fasting pie with mushrooms (house recommendation) or potatoes, fasting uštipci with ajvar or jam, grilled squid, and fish on days when fish is allowed.",
+      a: `Yes, by arrangement. Fasting dishes: ${facts.en.fastingList}. On days when fish is allowed, there is fish too.`,
     },
     {
       q: "Is there music?",

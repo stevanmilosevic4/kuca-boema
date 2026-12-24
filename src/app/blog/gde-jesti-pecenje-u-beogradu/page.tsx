@@ -40,6 +40,14 @@ export default function Post() {
             ponedeljka.
           </li>
           <li>
+            <strong>Rezervacija:</strong> ako želite pečenje, napišite to u
+            napomeni pri{" "}
+            <a href="/rezervacije/" className="text-wine underline decoration-gold underline-offset-4">
+              rezervaciji stola
+            </a>
+            .
+          </li>
+          <li>
             <strong>Cena:</strong> 4.400 dinara za 1 kg, bez kostiju (100 g =
             440 dinara).
           </li>

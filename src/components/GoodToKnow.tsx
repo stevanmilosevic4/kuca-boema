@@ -8,14 +8,14 @@ export default function GoodToKnow({ lang = "sr" }: { lang?: Lang }) {
       ? [
           f.confirmation,
           "Want a quieter table or a high chair, or coming with your dog? Write it in the note.",
-          `Praseće bajadere (boneless roast pork) are hot ${f.roastHot}.`,
+          `Praseće bajadere (boneless roast pork) are hot ${f.roastHot}. ${f.roastReserve}`,
           f.parkingShort + " A space cannot be reserved.",
           f.bigGroups,
         ]
       : [
           "Potvrdu dobijate porukom ili pozivom. Rezervacija se ne potvrđuje automatski.",
           "Ako želite mirniji sto, stolicu za decu ili dolazite sa psom, napišite to u napomeni.",
-          `Praseće bajadere su vruće ${f.roastHot}.`,
+          `Praseće bajadere su vruće ${f.roastHot}. ${f.roastReserve}`,
           f.parkingShort + " Mesto ne može da se rezerviše.",
           f.bigGroups,
         ];

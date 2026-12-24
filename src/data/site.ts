@@ -47,6 +47,10 @@ export const facts = {
     confirmation:
       "Rezervacija se ne potvrđuje automatski. Potvrdu vam šaljemo porukom ili vas zovemo.",
     bigGroups: "Za više od 15 osoba meni dogovaramo telefonom.",
+    roastReserve:
+      "Ako želite pečenje, napišite to u napomeni pri rezervaciji stola.",
+    fastingList:
+      "posna pita sa pečurkama (preporuka kuće) i sa krompirom, posni uštipci sa ajvarom ili džemom, lignje na žaru, prebranac, pečurke na žaru, grilovano povrće i salate bez sira i pavlake",
     takeaway: "Dostavu nemamo. Sva jela možete poneti, uz poziv unapred.",
     amenities:
       "Primamo kartice, imamo besplatan Wi-Fi i stolice za decu. Psi su dobrodošli.",
@@ -72,6 +76,10 @@ export const facts = {
     confirmation:
       "Bookings are not confirmed automatically. We confirm by message or by phone.",
     bigGroups: "For more than 15 guests, we agree the menu by phone.",
+    roastReserve:
+      "If you want roast pork, mention it in the note when you book a table.",
+    fastingList:
+      "fasting pie with mushrooms (house recommendation) or potatoes, fasting uštipci with ajvar or jam, grilled squid, prebranac (baked beans), grilled mushrooms, grilled vegetables and salads without cheese or sour cream",
     takeaway: "We don't deliver. Every dish can be taken away if you call ahead.",
     amenities:
       "We take cards and have free Wi-Fi and high chairs for children. Dogs are welcome.",

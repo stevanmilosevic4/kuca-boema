@@ -32,6 +32,10 @@ export const faq: FaqItem[] = [
     a: `Praseće bajadere, pečenje bez kostiju. Prase se prvo otkosti, pa se peče. Vruće je ${sr.roastHot}. Cena: ${sr.roastPrice}.`,
   },
   {
+    q: "Mogu li da rezervišem pečenje?",
+    a: sr.roastReserve,
+  },
+  {
     q: "Zašto je pečenje bez kostiju skuplje po kilogramu?",
     a: sr.roastWhyPrice,
   },
@@ -50,7 +54,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: "Da li imate posna jela?",
-    a: "Da. Posna pita sa pečurkama (preporuka kuće), posna pita sa krompirom, posni uštipci sa ajvarom ili džemom i lignje na žaru. U dane kada je riba dozvoljena, tu je i riba.",
+    a: `Da: ${sr.fastingList}. U dane kada je riba dozvoljena, tu je i riba.`,
     link: { href: "/posna-hrana/", label: "Posna hrana" },
   },
   {
@@ -129,6 +133,10 @@ export const faqEn: FaqItem[] = [
     a: `Praseće bajadere, boneless roast pork. The pig is deboned first and then roasted. It is hot ${en.roastHot}. Price: ${en.roastPrice}.`,
   },
   {
+    q: "Can I reserve roast pork?",
+    a: en.roastReserve,
+  },
+  {
     q: "Why does boneless roast pork cost more per kilo?",
     a: en.roastWhyPrice,
   },
@@ -147,7 +155,7 @@ export const faqEn: FaqItem[] = [
   },
   {
     q: "Do you have fasting (posno) dishes?",
-    a: "Yes. Fasting pie with mushrooms (house recommendation), fasting pie with potatoes, fasting uštipci with ajvar or jam, and grilled squid. On days when fish is allowed, there is fish too.",
+    a: `Yes: ${en.fastingList}. On days when fish is allowed, there is fish too.`,
     link: { href: "/en/menu/#posna-jela", label: "Fasting dishes on the menu" },
   },
   {

@@ -51,6 +51,9 @@ export default function SlavePage() {
         <li>posna pita sa krompirom</li>
         <li>posni uštipci sa ajvarom ili džemom</li>
         <li>lignje na žaru</li>
+        <li>prebranac</li>
+        <li>pečurke na žaru i grilovano povrće</li>
+        <li>salate bez sira i pavlake</li>
         <li>riba, za dane kada je riba dozvoljena</li>
       </ul>
       <p className="mt-3 text-ink-soft leading-relaxed">

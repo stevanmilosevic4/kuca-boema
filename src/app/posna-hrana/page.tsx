@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: pageAlternates("/posna-hrana/"),
   title: "Posna hrana u Rakovici: posna pita, uštipci, lignje",
   description:
-    "Posna jela u Kući Boema u Rakovici: posna pita sa pečurkama (preporuka kuće) i sa krompirom, posni uštipci sa ajvarom ili džemom, lignje na žaru i riba.",
+    "Posna jela u Kući Boema u Rakovici: posna pita sa pečurkama (preporuka kuće) i krompirom 1.190 din, uštipci, lignje, prebranac, pečurke, povrće, salate.",
 };
 
 const h2 = "mt-10 font-display text-2xl text-wine";
@@ -35,8 +35,9 @@ export default function PosnaHranaPage() {
 
       <p className="text-lg text-ink-soft leading-relaxed">
         Da, imamo posna jela. Preporuka kuće je posna pita sa pečurkama. Tu su
-        i posna pita sa krompirom, posni uštipci sa ajvarom ili džemom i lignje
-        na žaru. U dane kada je riba dozvoljena, imamo i ribu.
+        i posna pita sa krompirom, posni uštipci sa ajvarom ili džemom, lignje
+        na žaru, prebranac, pečurke na žaru, grilovano povrće i salate bez sira
+        i pavlake. U dane kada je riba dozvoljena, imamo i ribu.
       </p>
 
       <h2 className={h2}>Posna jela i cene</h2>

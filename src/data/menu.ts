@@ -3,7 +3,7 @@
 
 // Datum kada su cene poslednji put stvarno proverene sa restoranom.
 // Menjati SAMO posle provere jelovnika.
-export const MENU_CHECKED = { sr: "11. jul 2026.", en: "11 July 2026", iso: "2026-07-11" };
+export const MENU_CHECKED = { sr: "24. decembar 2026.", en: "24 December 2026", iso: "2026-12-24" };
 
 // Oznake: posno (potvrdio restoran), riba (samo u dane kad je riba
 // dozvoljena), preporuka kuće.
@@ -100,8 +100,8 @@ export const menu: MenuCategory[] = [
     items: [
       { name: "Grilovani sir 150 g", price: "620" },
       { name: "Pohovani kačkavalj 150 g", price: "590" },
-      { name: "Pečurke na žaru 350 g", price: "590" },
-      { name: "Grilovano povrće 300 g", price: "590" },
+      { name: "Pečurke na žaru 350 g", price: "590", tags: ["posno"] },
+      { name: "Grilovano povrće 300 g", price: "590", tags: ["posno"] },
     ],
   },
   {
@@ -160,7 +160,7 @@ export const menu: MenuCategory[] = [
       { name: "Čorbast pasulj", price: "750" },
       { name: "Juneći gulaš", price: "990" },
       { name: "Mućkalica", price: "890" },
-      { name: "Prebranac", price: "650" },
+      { name: "Prebranac", price: "650", tags: ["posno"] },
       { name: "Punjene paprike", price: "890" },
       { name: "Sarmice od zelja", price: "890" },
     ],
@@ -191,23 +191,23 @@ export const menu: MenuCategory[] = [
     items: [
       { name: "Čeri paprike punjene sirom", price: "450" },
       { name: "Paprika u pavlaci", price: "450" },
-      { name: "Paradajz", price: "350" },
+      { name: "Paradajz", price: "350", tags: ["posno"] },
       { name: "Paradajz sa sirom", price: "390" },
-      { name: "Krastavac", price: "350" },
-      { name: "Srpska", price: "420" },
+      { name: "Krastavac", price: "350", tags: ["posno"] },
+      { name: "Srpska", price: "420", tags: ["posno"] },
       { name: "Šopska", price: "440" },
       { name: "Grčka salata", price: "620" },
       { name: "Prolećna salata", price: "420" },
-      { name: "Zelena salata", price: "360" },
-      { name: "Kupus salata", price: "360" },
-      { name: "Pečena paprika", price: "420" },
-      { name: "Sveža ljuta paprika", price: "150" },
-      { name: "Pečena ljuta paprika", price: "180" },
-      { name: "Mladi luk", price: "320" },
+      { name: "Zelena salata", price: "360", tags: ["posno"] },
+      { name: "Kupus salata", price: "360", tags: ["posno"] },
+      { name: "Pečena paprika", price: "420", tags: ["posno"] },
+      { name: "Sveža ljuta paprika", price: "150", tags: ["posno"] },
+      { name: "Pečena ljuta paprika", price: "180", tags: ["posno"] },
+      { name: "Mladi luk", price: "320", tags: ["posno"] },
       { name: "Moravska salata", price: "480" },
-      { name: "Kiseli kupus", price: "420" },
-      { name: "Turšija", price: "450" },
-      { name: "Ren", price: "280" },
+      { name: "Kiseli kupus", price: "420", tags: ["posno"] },
+      { name: "Turšija", price: "450", tags: ["posno"] },
+      { name: "Ren", price: "280", tags: ["posno"] },
     ],
   },
   {
