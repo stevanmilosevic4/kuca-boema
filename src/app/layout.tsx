@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://kucaboema.rs"),
   // Potvrda vlasništva za Bing Webmaster Tools — ne brisati.
   verification: { other: { "msvalidate.01": "F2CF6C55D2B3BCF0212F218A4802A933" } },
-  // Title ≤60: primarna ključna reč "kafana Kuća Boema" na početku.
+  // Title ≤60: ime na početku, pa "restoran i kafana u Rakovici".
   title: {
-    default: "Kafana Kuća Boema — boemska kafana u Rakovici, Beograd",
+    default: "Kuća Boema — restoran i kafana u Rakovici, Beograd",
     template: "%s — Kuća Boema",
   },
   // Description ≤155, sa primarnom ključnom reči i USP-om.
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     "praseće pečenje bez kostiju",
   ],
   openGraph: {
-    title: "Kafana Kuća Boema — boemska kafana u Rakovici, Beograd",
+    title: "Kuća Boema — restoran i kafana u Rakovici, Beograd",
     description:
       "Domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Hasanaginice 8a, Rakovica.",
     locale: "sr_RS",

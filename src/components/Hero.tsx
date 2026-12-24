@@ -33,7 +33,7 @@ export default function Hero() {
         </h1>
         <div className="mx-auto my-6 h-px w-40 bg-gold/70" />
         <p className="mx-auto max-w-xl text-lg text-cream/85 sm:text-xl">
-          Tradicionalna beogradska kafana u Rakovici — domaća kuhinja, čuveno
+          Restoran i tradicionalna beogradska kafana u Rakovici — domaća kuhinja, čuveno
           pečenje i živa muzika uz pravi boemski duh.
         </p>
 
