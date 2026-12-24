@@ -11,6 +11,10 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: "post-i-posna-pita",
+    title: "Post: malo istorije, malo mudrosti i jedna dobra pita",
+  },
+  {
     slug: "prasece-bajaderice-beograd",
     title: "Praseće bajaderice — pečenje bez kosti koje izlazi vruće u 15h",
   },

@@ -2,12 +2,20 @@
 // i za FAQPage JSON-LD (Google + AI asistenti čitaju isti tekst).
 // Menjati samo uz proverene podatke (radno vreme, telefoni, muzika).
 
-export type FaqItem = { q: string; a: string };
+export type FaqItem = {
+  q: string;
+  a: string;
+  link?: { href: string; label: string };
+};
 
 export const faq: FaqItem[] = [
   {
     q: "Gde se nalazi Kuća Boema?",
     a: "Kuća Boema se nalazi u ulici Hasanaginice 8a, u Rakovici, u Beogradu.",
+  },
+  {
+    q: "Da li je Kuća Boema restoran ili kafana?",
+    a: "I jedno i drugo. Preko dana smo restoran domaće srpske kuhinje u Rakovici, a četvrtkom i petkom uveče i kafana sa živom muzikom.",
   },
   {
     q: "Koje je radno vreme?",
@@ -27,11 +35,12 @@ export const faq: FaqItem[] = [
   },
   {
     q: "Da li imate živu muziku?",
-    a: "Da. Svakog petka od 20h je živa muzika — klavijature i dva pevača. Četvrtkom sviraju tamburaši.",
+    a: "Da. Četvrtkom od 19h sviraju tamburaši, a petkom od 20h je živa muzika — klavijature, pevač i pevačica.",
   },
   {
     q: "Kako da rezervišem sto?",
-    a: "Pozovite nas na 060 500 9551 ili 011 359 2765. Možete nam pisati i na Instagramu, @kucaboema.",
+    a: "Rezervišite online, preko forme na kucaboema.rs/rezervacije. Potreban je samo minut.",
+    link: { href: "/rezervacije/", label: "Otvorite formu za rezervaciju" },
   },
   {
     q: "Da li mogu da naručim hranu za poneti?",

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { faq } from "@/data/faq";
 
 // Česta pitanja — vidljiv tekst + FAQPage JSON-LD iz istog izvora.
@@ -29,7 +30,20 @@ export default function Faq() {
           {faq.map((f) => (
             <div key={f.q} className="py-5">
               <dt className="font-display text-xl text-wine">{f.q}</dt>
-              <dd className="mt-2 leading-relaxed text-ink-soft">{f.a}</dd>
+              <dd className="mt-2 leading-relaxed text-ink-soft">
+                {f.a}
+                {f.link && (
+                  <>
+                    {" "}
+                    <Link
+                      href={f.link.href}
+                      className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+                    >
+                      {f.link.label}
+                    </Link>
+                  </>
+                )}
+              </dd>
             </div>
           ))}
         </dl>

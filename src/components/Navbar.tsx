@@ -66,12 +66,12 @@ export default function Navbar() {
             </li>
           ))}
           <li>
-            <a
-              href="tel:+381605009551"
+            <Link
+              href="/rezervacije/"
               className="rounded-full border border-gold px-4 py-1.5 text-sm font-medium text-gold-soft transition-colors hover:bg-gold hover:text-wine-dark"
             >
               Rezervacije
-            </a>
+            </Link>
           </li>
         </ul>
 
@@ -116,13 +116,13 @@ export default function Navbar() {
             </li>
           ))}
           <li>
-            <a
-              href="tel:+381605009551"
+            <Link
+              href="/rezervacije/"
               onClick={() => setOpen(false)}
               className="mt-2 inline-block rounded-full border border-gold px-4 py-2 text-sm font-medium text-gold-soft"
             >
-Rezervacije · 060 500 9551
-            </a>
+              Rezervacije
+            </Link>
           </li>
         </ul>
       )}

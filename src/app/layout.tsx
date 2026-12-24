@@ -18,14 +18,16 @@ const inter = Inter({
 export const metadata: Metadata = {
   // Apsolutna osnova za OG slike i linkove pri deljenju.
   metadataBase: new URL("https://kucaboema.rs"),
-  // Title ≤60: primarna ključna reč "kafana Kuća Boema" na početku.
+  // Potvrda vlasništva za Bing Webmaster Tools — ne brisati.
+  verification: { other: { "msvalidate.01": "F2CF6C55D2B3BCF0212F218A4802A933" } },
+  // Title ≤60: ime na početku, pa "restoran i kafana u Rakovici".
   title: {
-    default: "Kafana Kuća Boema — boemska kafana u Rakovici, Beograd",
+    default: "Kuća Boema — restoran i kafana u Rakovici, Beograd",
     template: "%s — Kuća Boema",
   },
   // Description ≤155, sa primarnom ključnom reči i USP-om.
   description:
-    "Kafana Kuća Boema u Rakovici, Beograd — domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Rezervacije: 060 500 9551.",
+    "Kuća Boema, restoran i kafana u Rakovici, Beograd — domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Rezervišite sto online.",
   keywords: [
     "kafana Kuća Boema",
     "Kuća Boema Beograd",
@@ -43,9 +45,9 @@ export const metadata: Metadata = {
     "praseće pečenje bez kostiju",
   ],
   openGraph: {
-    title: "Kafana Kuća Boema — boemska kafana u Rakovici, Beograd",
+    title: "Kuća Boema — restoran i kafana u Rakovici, Beograd",
     description:
-      "Domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Hasanaginice 8a, Rakovica.",
+      "Restoran i kafana u Rakovici: domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Hasanaginice 8a.",
     locale: "sr_RS",
     type: "website",
     images: ["/logo/og.jpg"],
@@ -57,24 +59,25 @@ const restaurantSchema = {
   "@context": "https://schema.org",
   "@type": ["Restaurant", "LocalBusiness"],
   name: "Kuća Boema",
-  alternateName: "Kafana Kuća Boema",
+  alternateName: ["Restoran Kuća Boema", "Kafana Kuća Boema"],
   description:
-    "Boemska kafana u Rakovici — domaća kuhinja, praseće bajadere (pečenje bez kostiju) i živa muzika.",
+    "Restoran i boemska kafana u Rakovici, Beograd — domaća kuhinja, praseće bajadere (pečenje bez kostiju) i živa muzika.",
   servesCuisine: "Serbian",
   image: "https://kucaboema.rs/logo/og.jpg",
   telephone: "+381605009551",
+  email: "office@kucaboema.rs",
   // Drugi broj (fiksni) — isti kao na strani Kontakt.
   contactPoint: [
     {
       "@type": "ContactPoint",
       telephone: "+381605009551",
-      contactType: "reservations",
+      contactType: "customer service",
       availableLanguage: ["sr", "en"],
     },
     {
       "@type": "ContactPoint",
       telephone: "+381113592765",
-      contactType: "reservations",
+      contactType: "customer service",
       availableLanguage: ["sr"],
     },
   ],
@@ -107,7 +110,11 @@ const restaurantSchema = {
       closes: "20:00",
     },
   ],
-  acceptsReservations: true,
+  acceptsReservations: "https://kucaboema.rs/rezervacije/",
+  potentialAction: {
+    "@type": "ReserveAction",
+    target: "https://kucaboema.rs/rezervacije/",
+  },
   amenityFeature: [
     {
       "@type": "LocationFeatureSpecification",

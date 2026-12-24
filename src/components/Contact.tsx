@@ -1,10 +1,8 @@
-/*
-  Reservations / contact.
+import Link from "next/link";
 
-  Static site — no server. Guests reserve by phone (the `tel:` links open the
-  dialer pre-filled) or via Instagram. If you ever want an on-site reservation
-  form, sign up at https://formspree.io (free) and drop in a <form> that posts
-  to your Formspree endpoint — it works on static hosting.
+/*
+  Kontakt. Rezervacije idu isključivo preko online forme (/rezervacije/) —
+  telefon je samo za poručivanje za poneti i dogovor o većim proslavama.
 */
 
 export default function Contact() {
@@ -19,17 +17,24 @@ export default function Contact() {
         </h2>
         <div className="mx-auto my-6 h-px w-40 bg-gold/60" />
         <p className="mx-auto max-w-xl text-cream/75">
-          Za rezervacije i veće proslave pozovite nas — odgovaramo u najkraćem
-          roku. Preporučujemo rezervaciju vikendom.
+          Popunite kratku formu i recite nam kada dolazite i koliko vas je.
+          Za vikend i veče uz muziku rezervišite na vreme.
         </p>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-3">
+        <Link
+          href="/rezervacije/"
+          className="mt-8 inline-block rounded-full bg-gold px-8 py-3 font-medium text-wine-dark transition-transform hover:scale-105"
+        >
+          Rezervišite online
+        </Link>
+
+        <div className="mt-10 grid gap-4 sm:grid-cols-2">
           <a
             href="tel:+381605009551"
             className="rounded-sm border border-gold/30 bg-cream/5 p-6 transition-colors hover:bg-cream/10"
           >
             <p className="text-sm uppercase tracking-widest text-gold-soft">
-              Rezervacije
+              Za poneti i veće proslave
             </p>
             <p className="mt-2 text-cream">060 500 9551</p>
           </a>
@@ -53,14 +58,16 @@ export default function Contact() {
             </p>
             <p className="mt-2 text-cream">@kucaboema</p>
           </a>
+          <a
+            href="mailto:office@kucaboema.rs"
+            className="rounded-sm border border-gold/30 bg-cream/5 p-6 transition-colors hover:bg-cream/10"
+          >
+            <p className="text-sm uppercase tracking-widest text-gold-soft">
+              Email
+            </p>
+            <p className="mt-2 text-cream">office@kucaboema.rs</p>
+          </a>
         </div>
-
-        <a
-          href="tel:+381605009551"
-          className="mt-10 inline-block rounded-full bg-gold px-8 py-3 font-medium text-wine-dark transition-transform hover:scale-105"
-        >
-          Pozovite za rezervaciju
-        </a>
       </div>
     </section>
   );

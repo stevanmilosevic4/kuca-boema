@@ -69,8 +69,9 @@ export default function Post() {
         Za slavu vam odvojimo deo sale, samo za vaše goste. Društvo od deset
         ili od četrdeset — dogovorimo se. Slavski kolač i žito donesete svoje,
         mesto na stolu ih čeka. Leti radi i bašta, a parkinga oko kafane ima
-        dovoljno, pa niko ne kruži po kraju. Padne li vam slava u petak,
-        dobijate i tamburaše — živa muzika svira petkom od 20 časova. Isto važi
+        dovoljno, pa niko ne kruži po kraju. Padne li vam slava u četvrtak,
+        dobijate i tamburaše, od 19 časova. Petkom od 20 časova sviraju
+        klavijature, uz pevača i pevačicu. Isto važi
         za krštenja i rođendane: meni po dogovoru, vaš deo sale i domaćinski
         red.
       </p>
@@ -79,8 +80,15 @@ export default function Post() {
         Kako da zakažete slavu
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Pozovite 060 500 9551 ili fiksni 011/359-2765. Dogovorimo datum, broj
-        gostiju i meni — mrsni ili posni. Radimo od utorka do subote od 9 do
+        Pošaljite datum i broj gostiju kroz{" "}
+        <Link
+          href="/rezervacije/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          online formu
+        </Link>
+        . Za više od 15 osoba pozovite 060 500 9551, da dogovorimo meni —
+        mrsni ili posni. Radimo od utorka do subote od 9 do
         23, nedeljom od 10 do 20, a ponedeljkom smo zatvoreni, pa taj dan
         imajte u vidu kad birate datum.
       </p>

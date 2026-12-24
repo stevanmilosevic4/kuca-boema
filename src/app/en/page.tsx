@@ -8,7 +8,7 @@ import SetLang from "@/components/SetLang";
 export const metadata: Metadata = {
   title: "Traditional Serbian restaurant in Belgrade",
   description:
-    "Kuća Boema is a traditional Serbian restaurant (kafana) in Rakovica, Belgrade: boneless roast pork, grill, home cooking and live music every Friday. +381 60 500 9551.",
+    "Kuća Boema is a traditional Serbian restaurant (kafana) in Rakovica, Belgrade: boneless roast pork, grill, home cooking and live music on Thursdays and Fridays. Book online.",
   alternates: {
     canonical: "/en/",
     languages: { sr: "/", en: "/en/" },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kuća Boema — traditional Serbian restaurant in Belgrade",
     description:
-      "Boneless roast pork, grill, home cooking and live music every Friday. Hasanaginice 8a, Rakovica, Belgrade.",
+      "Boneless roast pork, grill, home cooking and live music on Thursdays and Fridays. Hasanaginice 8a, Rakovica, Belgrade.",
     locale: "en_GB",
     type: "website",
     images: ["/logo/og.jpg"],
@@ -42,15 +42,15 @@ const faqEn = [
   },
   {
     q: "Is there live music?",
-    a: "Yes. Every Friday from 20:00 there is live music with a keyboard player and two singers. On Thursdays, tamburica players perform.",
+    a: "Yes. On Thursdays from 19:00, tamburica players perform. On Fridays from 20:00 there is live music with a keyboard player, a male singer and a female singer.",
   },
   {
     q: "How do I book a table?",
-    a: "Call +381 60 500 9551 or +381 11 359 2765, or message @kucaboema on Instagram.",
+    a: "Book online with the form at kucaboema.rs/rezervacije. It takes about a minute.",
   },
   {
     q: "Can I order takeaway?",
-    a: "Yes. Every dish can be ordered to take away. Please call ahead.",
+    a: "Yes. Every dish can be ordered to take away. Please call ahead on +381 60 500 9551.",
   },
   {
     q: "Do you host celebrations?",
@@ -143,8 +143,9 @@ export default function EnglishPage() {
         Live music on Thursdays and Fridays
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Every Friday from 20:00 we have live music with a keyboard player and
-        two singers. On Thursdays, tamburica players perform. Please book a
+        On Thursdays from 19:00, tamburica players perform. On Fridays from
+        20:00 we have live music with a keyboard player, a male singer and a
+        female singer. Please book a
         table in advance.
       </p>
 
@@ -170,30 +171,14 @@ export default function EnglishPage() {
 
       <h2 className="mt-10 font-display text-2xl text-wine">Reservations</h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
-        Call{" "}
-        <a
-          href="tel:+381605009551"
-          className="text-wine underline decoration-gold underline-offset-4"
+        Fill in the short{" "}
+        <Link
+          href="/rezervacije/?lang=en"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
         >
-          +381 60 500 9551
-        </a>{" "}
-        or{" "}
-        <a
-          href="tel:+381113592765"
-          className="text-wine underline decoration-gold underline-offset-4"
-        >
-          +381 11 359 2765
-        </a>
-        , or message{" "}
-        <a
-          href="https://www.instagram.com/kucaboema/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-wine underline decoration-gold underline-offset-4"
-        >
-          @kucaboema
-        </a>{" "}
-        on Instagram.
+          online booking form
+        </Link>{" "}
+        and tell us when you are coming and how many of you there are.
       </p>
       <p className="mt-3 text-ink-soft leading-relaxed">
         The{" "}

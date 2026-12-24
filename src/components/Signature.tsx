@@ -56,12 +56,12 @@ export default function Signature() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
-            <a
-              href="#kontakt"
+            <Link
+              href="/rezervacije/"
               className="rounded-full bg-gold px-7 py-3 font-medium text-wine-dark transition-transform hover:scale-105"
             >
               Rezervišite Vaš Sto
-            </a>
+            </Link>
             <Link
               href="/jelovnik/"
               className="rounded-full border border-gold-soft/60 px-7 py-3 font-medium text-cream transition-colors hover:bg-cream/10"

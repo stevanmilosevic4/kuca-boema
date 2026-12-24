@@ -7,11 +7,11 @@ export default function About() {
             O nama
           </p>
           <h2 className="font-display text-4xl text-wine sm:text-5xl">
-            Boemska kafana u srcu Rakovice
+            Restoran i boemska kafana u srcu Rakovice
           </h2>
           <div className="rule-gold my-6 max-w-xs" />
           <p className="mb-4 text-ink-soft leading-relaxed">
-            Kuća Boema je tradicionalna kafana u Rakovici, otvorena 2024. godine
+            Kuća Boema je restoran i tradicionalna kafana u Rakovici, otvorena 2024. godine
             sa jednom idejom — da vrati toplinu prave beogradske kafane, daleko
             od gradske gužve, tamo gde se gost oseća kao kod svoje kuće.
           </p>

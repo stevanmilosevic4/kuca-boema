@@ -35,30 +35,25 @@ src/
     Menu.tsx       # jelovnik (čita iz src/data/menu.ts)
     Gallery.tsx    # galerija
     Visit.tsx      # radno vreme + mapa
-    Contact.tsx    # rezervacije (telefon / email)
+    Contact.tsx    # online rezervacija, telefon, email
     Footer.tsx
   data/
     menu.ts        # <- OVDE menjate jela i cene
 ```
 
-## Šta da izmenite (pravi podaci)
+## Podaci o kafani
 
-- **Telefon** — `+381 11 123 4567` (Navbar.tsx, Contact.tsx)
-- **Email** — `rezervacije@kucaboema.rs` (Contact.tsx)
-- **Adresa** — `Skadarska 29` (Visit.tsx, Footer.tsx) i koordinate mape (Visit.tsx)
-- **Instagram** — link (Contact.tsx)
-- **Jelovnik** — `src/data/menu.ts`
-- **Slike** — stavite fajlove u `public/` i zamenite gradijent-pločice u
-  `Hero.tsx`, `About.tsx`, `Gallery.tsx`
+- **Adresa:** Hasanaginice 8a, Rakovica, 11090 Beograd
+- **Telefon:** +381 60 500 9551, fiksni +381 11 359 2765
+- **Email:** office@kucaboema.rs
+- **Radno vreme:** utorak–subota 09–23h, nedelja 10–20h, ponedeljak neradan
+- **Sajt:** https://kucaboema.rs
+- **Rezervacije:** https://kucaboema.rs/rezervacije/ (online forma)
+- **Instagram:** @kucaboema
 
-## Objavljivanje na GitHub Pages
+Jela i cene se menjaju u `src/data/menu.ts`.
 
-1. Napravite repo na GitHub-u pod imenom **`kuca-boema`** i push-ujte kod.
-2. U repo-u: **Settings → Pages → Build and deployment → Source = GitHub Actions**.
-3. Svaki `git push` na granu `main` automatski build-uje i objavljuje sajt
-   (vidi `.github/workflows/deploy.yml`).
+## Objavljivanje
 
-Sajt će biti dostupan na: `https://<vaš-username>.github.io/kuca-boema/`
-
-> Ime repo-a (`kuca-boema`) mora da se poklapa sa `basePath` u
-> `next.config.ts`. Ako koristite drugo ime ili sopstveni domen, izmenite tamo.
+Svaki `git push` na granu `main` automatski build-uje i objavljuje sajt na
+https://kucaboema.rs (vidi `.github/workflows/deploy.yml`).

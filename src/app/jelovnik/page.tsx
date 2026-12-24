@@ -108,12 +108,12 @@ export default function JelovnikPage() {
           </div>
 
           <div className="mt-16 text-center">
-            <a
-              href="tel:+381605009551"
+            <Link
+              href="/rezervacije/"
               className="inline-block rounded-full bg-gold px-8 py-3 font-medium text-wine-dark transition-transform hover:scale-105"
             >
-              Rezervacije: 060 500 9551
-            </a>
+              Rezervišite sto
+            </Link>
             <p className="mt-6">
               <Link
                 href="/"

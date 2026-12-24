@@ -78,8 +78,9 @@ export default function Post() {
       </h2>
       <p className="mt-3 text-ink-soft leading-relaxed">
         Zato što se do nas lako stiže, a parkinga oko kafane ima dovoljno — bez
-        kruženja i nervoze. Kad je lepo vreme, sedi se u bašti. Petkom od 20h
-        sviraju tamburaši i starogradska muzika, pa se ručak ume pretvoriti u
+        kruženja i nervoze. Kad je lepo vreme, sedi se u bašti. Četvrtkom od 19h
+        sviraju tamburaši, petkom od 20h je živa muzika, pa se ručak ume
+        pretvoriti u
         veče. Radimo od utorka do subote od 9 do 23h, nedeljom od 10 do 20h, a
         ponedeljkom se odmaramo. Gosti su nam na Google-u dali ocenu 4,9. Ne
         hvalimo se, samo kažemo.
@@ -87,8 +88,14 @@ export default function Post() {
 
       <p className="mt-8 text-ink-soft leading-relaxed">
         Sledeći put kad se zapitate gde jesti pečenje u Beogradu, znajte da vas
-        u Hasanaginice 8a čeka odgovor koji se oseti već s vrata — sto
-        rezervišite na 060 500 9551 ili 011/359-2765.
+        u Hasanaginice 8a čeka odgovor koji se oseti već s vrata — sto{" "}
+        <Link
+          href="/rezervacije/"
+          className="text-wine underline decoration-gold underline-offset-4 hover:text-gold"
+        >
+          rezervišite online
+        </Link>
+        .
       </p>
       <p className="mt-6 text-ink-soft">
         Pogledajte{" "}
