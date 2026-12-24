@@ -62,13 +62,13 @@ export const menu: MenuCategory[] = [
       {
         name: "Posna pita sa pečurkama",
         description: "u pitu ide ulje",
-        price: null,
+        price: "1.190",
         tags: ["posno", "preporuka"],
       },
       {
         name: "Posna pita sa krompirom",
         description: "u pitu ide ulje",
-        price: null,
+        price: "1.190",
         tags: ["posno"],
       },
       { name: "Omlet po želji", price: "450" },

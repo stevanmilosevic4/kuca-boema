@@ -4,7 +4,7 @@ import PageShell from "@/components/PageShell";
 import { TagBadge } from "@/components/MenuList";
 import { dishesWithTag } from "@/data/menu-view";
 import { MENU_CHECKED } from "@/data/menu";
-import { facts, site } from "@/data/site";
+import { facts } from "@/data/site";
 import { pageAlternates } from "@/data/pages";
 
 // Primarna ključna reč: "posna hrana Rakovica" / "posna jela restoran".
@@ -70,11 +70,7 @@ export default function PosnaHranaPage() {
         <Link href="/jelovnik/" className={link}>
           jelovnika
         </Link>{" "}
-        (proverene {MENU_CHECKED.sr}). Za cenu posne pite pozovite{" "}
-        <a href={`tel:${site.phone.tel}`} className={link}>
-          {site.phone.display}
-        </a>
-        .
+        (proverene {MENU_CHECKED.sr}).
       </p>
 
       <h2 className={h2}>Riba, za dane kada je dozvoljena</h2>
