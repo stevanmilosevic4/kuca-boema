@@ -15,7 +15,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-6 text-center sm:flex-row sm:justify-between sm:text-left">
         <div>
           <p className="font-display text-lg text-gold-soft">Kuća Boema</p>
-          <p className="text-sm">Hasanaginice 8a · Rakovica · Beograd</p>
+          <p className="text-sm">Restoran i kafana · Hasanaginice 8a · Rakovica · Beograd</p>
           <nav className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-2 sm:justify-start">
             {footerLinks.map((l) => (
               <Link

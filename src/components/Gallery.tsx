@@ -13,7 +13,7 @@ type Photo = {
 const photos: Photo[] = [
   {
     src: "pecenje-na-raznju-priprema.jpg",
-    alt: "Priprema prasećeg pečenja na ražnju u kafani Kuća Boema, Rakovica",
+    alt: "Priprema prasećeg pečenja na ražnju — restoran Kuća Boema, Rakovica",
   },
   {
     src: "prasece-pecenje-razanj.jpg",
@@ -77,7 +77,7 @@ const photos: Photo[] = [
   },
   {
     src: "prasece-bajaderice-odozgo.jpg",
-    alt: "Praseće bajaderice odozgo — kafana Kuća Boema Rakovica",
+    alt: "Praseće bajaderice odozgo — restoran u Rakovici, Kuća Boema",
   },
 ];
 

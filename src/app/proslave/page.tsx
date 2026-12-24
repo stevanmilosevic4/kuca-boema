@@ -5,9 +5,9 @@ import PageShell from "@/components/PageShell";
 // Primarna ključna reč: "kafana za proslave Beograd"
 export const metadata: Metadata = {
   alternates: { canonical: "/proslave/" },
-  title: "Kafana za proslave Beograd",
+  title: "Restoran i kafana za proslave, Beograd",
   description:
-    "Kafana za proslave u Beogradu — rođendani, krštenja i porodična slavlja u kafani Kuća Boema u Rakovici. Domaća kuhinja i živa muzika. Rezervišite online.",
+    "Restoran i kafana za proslave u Beogradu — rođendani, krštenja i porodična slavlja u Kući Boema u Rakovici. Domaća kuhinja i živa muzika. Rezervišite online.",
 };
 
 export default function ProslavePage() {

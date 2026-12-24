@@ -14,6 +14,10 @@ export const faq: FaqItem[] = [
     a: "Kuća Boema se nalazi u ulici Hasanaginice 8a, u Rakovici, u Beogradu.",
   },
   {
+    q: "Da li je Kuća Boema restoran ili kafana?",
+    a: "I jedno i drugo. Preko dana smo restoran domaće srpske kuhinje u Rakovici, a uveče kafana sa živom muzikom.",
+  },
+  {
     q: "Koje je radno vreme?",
     a: "Radimo od utorka do subote od 09:00 do 23:00, a nedeljom od 10:00 do 20:00. Ponedeljkom ne radimo.",
   },

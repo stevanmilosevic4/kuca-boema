@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   // Description ≤155, sa primarnom ključnom reči i USP-om.
   description:
-    "Kafana Kuća Boema u Rakovici, Beograd — domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Rezervišite sto online.",
+    "Kuća Boema, restoran i kafana u Rakovici, Beograd — domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Rezervišite sto online.",
   keywords: [
     "kafana Kuća Boema",
     "Kuća Boema Beograd",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kuća Boema — restoran i kafana u Rakovici, Beograd",
     description:
-      "Domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Hasanaginice 8a, Rakovica.",
+      "Restoran i kafana u Rakovici: domaća kuhinja, vruće praseće bajadere svakim danom u 15h i živa muzika. Hasanaginice 8a.",
     locale: "sr_RS",
     type: "website",
     images: ["/logo/og.jpg"],
@@ -59,9 +59,9 @@ const restaurantSchema = {
   "@context": "https://schema.org",
   "@type": ["Restaurant", "LocalBusiness"],
   name: "Kuća Boema",
-  alternateName: "Kafana Kuća Boema",
+  alternateName: ["Restoran Kuća Boema", "Kafana Kuća Boema"],
   description:
-    "Boemska kafana u Rakovici — domaća kuhinja, praseće bajadere (pečenje bez kostiju) i živa muzika.",
+    "Restoran i boemska kafana u Rakovici, Beograd — domaća kuhinja, praseće bajadere (pečenje bez kostiju) i živa muzika.",
   servesCuisine: "Serbian",
   image: "https://kucaboema.rs/logo/og.jpg",
   telephone: "+381605009551",

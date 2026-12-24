@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/rezervacije/" },
   title: "Rezervišite svoj sto",
   description:
-    "Rezervišite sto u kafani Kuća Boema u Rakovici, Beograd — online, za minut. Utorak–subota 09–23h, nedelja 10–20h.",
+    "Rezervišite sto u restoranu Kuća Boema u Rakovici, Beograd — online, za minut. Utorak–subota 09–23h, nedelja 10–20h.",
 };
 
 export default function RezervacijePage() {
