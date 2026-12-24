@@ -15,7 +15,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: "Da li je Kuća Boema restoran ili kafana?",
-    a: "I jedno i drugo. Preko dana smo restoran domaće srpske kuhinje u Rakovici, a uveče kafana sa živom muzikom.",
+    a: "I jedno i drugo. Preko dana smo restoran domaće srpske kuhinje u Rakovici, a četvrtkom i petkom uveče i kafana sa živom muzikom.",
   },
   {
     q: "Koje je radno vreme?",
