@@ -1,7 +1,8 @@
 "use client";
 
-// Obaveštenje o kolačićima + analitika (Google Analytics i Microsoft Clarity).
-// Oba se učitavaju TEK kada posetilac klikne "Prihvatam" (pristanak po ZZPL-u).
+// Obaveštenje o kolačićima + analitika (Google Analytics i Microsoft Clarity)
+// + Meta piksel za oglašavanje.
+// Sve se učitava TEK kada posetilac klikne "Prihvatam" (pristanak po ZZPL-u).
 // Izbor se pamti u localStorage i može da se promeni klikom na "Kolačići" u dnu strane.
 
 import { useEffect, useState } from "react";
@@ -11,6 +12,7 @@ import { landingUtm } from "@/lib/utm";
 
 const CLARITY_ID = "zx68wo4e2x";
 const GA_ID = "G-5YE0T96MDQ";
+const META_PIXEL_ID = "1368965551841709";
 const STORAGE_KEY = "kb-cookie-consent";
 
 type Choice = "granted" | "denied";
@@ -92,13 +94,59 @@ function loadGa() {
   document.head.appendChild(s);
 }
 
+function pixelLoaded(): boolean {
+  const w = window as unknown as Record<string, unknown>;
+  return typeof w.fbq === "function";
+}
+
+type Fbq = {
+  (...args: unknown[]): void;
+  callMethod?: (...args: unknown[]) => void;
+  queue: unknown[];
+  push: Fbq;
+  loaded: boolean;
+  version: string;
+};
+
+function loadPixel() {
+  if (pixelLoaded()) return;
+  const w = window as unknown as Record<string, unknown>;
+  const fbq = function (...args: unknown[]) {
+    if (fbq.callMethod) fbq.callMethod(...args);
+    else fbq.queue.push(args);
+  } as Fbq;
+  fbq.push = fbq;
+  fbq.loaded = true;
+  fbq.version = "2.0";
+  fbq.queue = [];
+  w.fbq = fbq;
+  if (!w._fbq) w._fbq = fbq;
+  fbq("init", META_PIXEL_ID);
+
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://connect.facebook.net/en_US/fbevents.js";
+  document.head.appendChild(s);
+}
+
+// Poziva se pri svakom otvaranju strane (template se ponovo montira).
+function trackPixelPage(pathname: string) {
+  const w = window as unknown as { fbq?: (...args: unknown[]) => void };
+  if (!w.fbq) return;
+  w.fbq("track", "PageView");
+  if (pathname.includes("/rezervacije")) {
+    w.fbq("track", "ViewContent", { content_name: "Rezervacije" });
+  }
+}
+
 function loadAnalytics() {
   loadClarity();
   loadGa();
+  loadPixel();
 }
 
 function clearAnalyticsCookies() {
-  for (const name of ["_clck", "_clsk", "_ga", "_ga_" + GA_ID.slice(2)]) {
+  for (const name of ["_clck", "_clsk", "_ga", "_ga_" + GA_ID.slice(2), "_fbp", "_fbc"]) {
     document.cookie = name + "=; Max-Age=0; path=/";
     document.cookie = name + "=; Max-Age=0; path=/; domain=.kucaboema.rs";
   }
@@ -107,7 +155,7 @@ function clearAnalyticsCookies() {
 const TEXT = {
   sr: {
     title: "Kolačići",
-    body: "Ovaj sajt koristi kolačiće za analitiku.",
+    body: "Ovaj sajt koristi kolačiće za analitiku i oglašavanje.",
     question: "Da li se slažete?",
     accept: "Prihvatam",
     decline: "Ne prihvatam",
@@ -115,7 +163,7 @@ const TEXT = {
   },
   en: {
     title: "Cookies",
-    body: "This site uses cookies for analytics.",
+    body: "This site uses cookies for analytics and advertising.",
     question: "Do you agree?",
     accept: "Accept",
     decline: "Decline",
@@ -132,7 +180,10 @@ export default function Template({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const saved = readChoice();
-    if (saved === "granted") loadAnalytics();
+    if (saved === "granted") {
+      loadAnalytics();
+      trackPixelPage(window.location.pathname);
+    }
     setOpen(saved === null);
     setReady(true);
   }, []);
@@ -142,10 +193,11 @@ export default function Template({ children }: { children: ReactNode }) {
     setOpen(false);
     if (v === "granted") {
       loadAnalytics();
+      trackPixelPage(window.location.pathname);
     } else {
       clearAnalyticsCookies();
       // Ako je analitika već radila u ovoj poseti, osveži stranu da se ugasi.
-      if (clarityLoaded() || gaLoaded()) window.location.reload();
+      if (clarityLoaded() || gaLoaded() || pixelLoaded()) window.location.reload();
     }
   }
 
