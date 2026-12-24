@@ -5,7 +5,6 @@ import Footer from "@/components/Footer";
 import SetLang from "@/components/SetLang";
 import MenuList from "@/components/MenuList";
 import FastingBox from "@/components/FastingBox";
-import { MENU_CHECKED } from "@/data/menu";
 import { menuSchema, menuSections } from "@/data/menu-view";
 import { facts, site } from "@/data/site";
 import { pageAlternates } from "@/data/pages";
@@ -59,9 +58,6 @@ export default function EnglishMenuPage() {
                 {site.phone.intl}
               </a>
               .
-            </p>
-            <p className="mt-4 text-sm text-cream/55">
-              Prices checked: <time dateTime={MENU_CHECKED.iso}>{MENU_CHECKED.en}</time>
             </p>
           </div>
 

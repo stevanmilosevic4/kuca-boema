@@ -1,10 +1,6 @@
 // Kompletan jelovnik — preuzet sa kucaboema.rs/menu (jul 2026),
 // transliterovan na latinicu. Sve cene su u dinarima, sa PDV-om.
 
-// Datum kada su cene poslednji put stvarno proverene sa restoranom.
-// Menjati SAMO posle provere jelovnika.
-export const MENU_CHECKED = { sr: "24. decembar 2026.", en: "24 December 2026", iso: "2026-12-24" };
-
 // Oznake: posno (potvrdio restoran), riba (samo u dane kad je riba
 // dozvoljena), preporuka kuće.
 export type MenuTag = "posno" | "riba" | "preporuka";

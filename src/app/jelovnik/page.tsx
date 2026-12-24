@@ -4,7 +4,6 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MenuList from "@/components/MenuList";
 import FastingBox from "@/components/FastingBox";
-import { MENU_CHECKED } from "@/data/menu";
 import { menuSchema, menuSections } from "@/data/menu-view";
 import { facts, site } from "@/data/site";
 import { pageAlternates } from "@/data/pages";
@@ -50,9 +49,6 @@ export default function JelovnikPage() {
                 {site.phone.display}
               </a>
               .
-            </p>
-            <p className="mt-4 text-sm text-cream/55">
-              Cene proverene: <time dateTime={MENU_CHECKED.iso}>{MENU_CHECKED.sr}</time>
             </p>
           </div>
 

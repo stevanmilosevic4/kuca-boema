@@ -3,7 +3,6 @@ import Link from "next/link";
 import PageShell from "@/components/PageShell";
 import { TagBadge } from "@/components/MenuList";
 import { dishesWithTag } from "@/data/menu-view";
-import { MENU_CHECKED } from "@/data/menu";
 import { facts } from "@/data/site";
 import { pageAlternates } from "@/data/pages";
 
@@ -70,8 +69,8 @@ export default function PosnaHranaPage() {
         Cene su u dinarima, iz{" "}
         <Link href="/jelovnik/" className={link}>
           jelovnika
-        </Link>{" "}
-        (proverene {MENU_CHECKED.sr}).
+        </Link>
+        .
       </p>
 
       <h2 className={h2}>Riba, za dane kada je dozvoljena</h2>
