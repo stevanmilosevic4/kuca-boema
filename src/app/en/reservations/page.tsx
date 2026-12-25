@@ -40,11 +40,11 @@ export default function ReservationsPage() {
         book at least a day ahead.
       </p>
 
-      <GoodToKnow lang="en" />
-
       <div className="my-8">
         <ReservationForm lang="en" />
       </div>
+
+      <GoodToKnow lang="en" />
 
       <h2 className="mt-10 font-display text-2xl text-wine">Opening hours and address</h2>
       <p className="mt-3 text-ink-soft leading-relaxed">

@@ -31,11 +31,11 @@ export default function RezervacijePage() {
         ranije.
       </p>
 
-      <GoodToKnow lang="sr" />
-
       <div className="my-8">
         <ReservationForm />
       </div>
+
+      <GoodToKnow lang="sr" />
 
       <h2 className="mt-10 font-display text-2xl text-wine">
         Radno vreme i adresa
